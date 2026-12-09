@@ -32,7 +32,7 @@ TC = '<mark>[TO CONFIRM]</mark>'
 MAIL = '<a data-support data-fill href="mailto:admin@transformationsolutions.site">admin@transformationsolutions.site</a>'
 
 
-def page(path, title, desc, body, robots=None):
+def page(path, title, desc, body, robots=None, scripts=()):
     url = ORIGIN + path
     mime = "font/woff2" if FONT == "woff2" else "font/ttf"
     head = f'''<!DOCTYPE html>
@@ -71,7 +71,7 @@ def page(path, title, desc, body, robots=None):
 </main>
 {FOOTER}
 <script src="/assets/js/site.js"></script>
-</body>
+{"".join(f'<script src="{js}"></script>' + chr(10) for js in scripts)}</body>
 </html>
 '''
     out = ROOT / path.lstrip("/")
@@ -228,3 +228,27 @@ page("/privacy/", "Privacy policy", "How Transformation Studio handles your data
 page("/terms/", "Terms of use", "Subscription terms for Transformation Studio: $9.99 a month or $99.99 a year, 7-day free trial, managed in your Apple ID settings.", terms)
 page("/support/", "Support", "Get help with Transformation Studio, and see how to cancel or restore your subscription.", support)
 page("/404.html", "Page not found", "This page could not be found.", notfound, robots="noindex")
+
+
+# ---------------------------------------------------------------- sign-in pages (AUTH-BRAND-001)
+# One shell per page; /assets/js/auth.js draws the page in the visitor's language (English, French, Spanish, German).
+# Not indexed: these pages are for people following a link, not for search.
+def auth(view, h1, lead):
+    return f'''<section class="doc auth">
+  <div class="wrap">
+    <div id="auth-lang" class="auth-lang" aria-label="Language"></div>
+    <div id="auth" data-view="{view}" aria-live="polite">
+      <div class="eyebrow">Account</div>
+      <h1>{h1}</h1>
+      <p class="lead">{lead}</p>
+      <noscript><p class="auth-status err">This page needs JavaScript. You can still sign in inside the Transformation Studio app.</p></noscript>
+    </div>
+  </div>
+</section>'''
+
+
+AUTH_JS = ("/assets/js/auth.js",)
+page("/login/", "Sign in", "Sign in to your Transformation Studio account.", auth("login", "Sign in", "One moment…"), robots="noindex", scripts=AUTH_JS)
+page("/auth/callback/", "Signing in", "Finishing signing in to Transformation Studio.", auth("callback", "Finishing signing in…", ""), robots="noindex", scripts=AUTH_JS)
+page("/account/", "Your account", "Your Transformation Studio account.", auth("account", "Your account", "One moment…"), robots="noindex", scripts=AUTH_JS)
+page("/reset-password/", "Reset your password", "Choose a new password for your Transformation Studio account.", auth("reset", "Reset your password", "One moment…"), robots="noindex", scripts=AUTH_JS)
