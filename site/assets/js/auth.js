@@ -19,7 +19,7 @@
     origin: "https://transformationstudio.site",
     callback: "/auth/callback/",
     reset: "/reset-password/",
-    minPassword: 8
+    minPassword: 12
   };
   var ORIGIN = location.origin === CFG.origin ? CFG.origin : location.origin; // local preview uses its own address
   var STORE = "ts-web-session", VERIFIER = "ts-pkce-verifier", LANG = "ts-lang";
