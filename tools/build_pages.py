@@ -128,7 +128,7 @@ privacy = doc("Privacy", "Privacy policy", "Last updated 12 December 2026.", f''
     <p>Speech-to-text and captions run on your device. Editing and exporting also happen on your device. {TC} <span class="tc-note">(that translation and voice clean-up also run on the device, on iPhone and iPad as well as Mac)</span></p>
 
     <h2>What we collect</h2>
-    <div class="tablewrap"><table>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="What we collect"><table>
       <thead><tr><th>What</th><th>Why</th><th>Legal basis (GDPR)</th></tr></thead>
       <tbody>
         <tr><td>Email address, and name if you sign in with Apple or Google</td><td>To create your account and sign you in</td><td>Contract</td></tr>

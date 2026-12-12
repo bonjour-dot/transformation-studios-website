@@ -83,7 +83,7 @@ def nav(home, join="#join"):
     aud_links = "".join(f'<a href="/{s}/">For {n.lower()}</a>' for s, n, _, _ in AUDIENCES)
     return f"""<header class="nav">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Transformation Studio home"><svg aria-hidden="true"><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a>
+    <a class="brand" href="/"><svg aria-hidden="true"><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a>
     <nav class="nav-links" aria-label="Main">
       <a href="{p}#how">How it works</a><a href="{p}#studios">Studios</a><a href="{p}#who">Who it's for</a><a href="{p}#pricing">Pricing</a><a href="{p}#story">Our story</a>
       <a class="btn btn-primary btn-sm" href="{join}">Join the launch list</a>
