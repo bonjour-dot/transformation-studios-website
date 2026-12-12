@@ -21,7 +21,6 @@
 <link rel="preload" href="/assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/growth.css">
-<link rel="stylesheet" href="/assets/css/live-demos.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
@@ -156,254 +155,346 @@
   </div>
 </section>
 
-<section class="band" id="try" style="padding-bottom:0">
+<section class="band" id="try">
   <div class="wrap">
-    <h2>Try it right here.</h2>
-    <p class="lead">These screens are live. Swipe the phones, tap record on the teleprompter, hold a paragraph in the transcript, and turn through the Mac.</p>
-    <p style="margin-top:14px"><span class="chip-st">In testing now</span></p>
-  </div>
-</section>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></symbol>
-<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6"/></symbol>
-<symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-9 8"/></symbol>
-<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
-<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></symbol>
-<symbol id="i-drive" viewBox="0 0 24 24"><rect x="3" y="13" width="18" height="6" rx="2"/><path d="M5 13l3-7h8l3 7"/></symbol>
-<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
-<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"/></symbol>
-<symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5L20 20M8.5 15.5L20 4"/></symbol>
-<symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3"/></symbol>
-<symbol id="i-redo" viewBox="0 0 24 24"><path d="M15 14l5-5-5-5M20 9H9a5 5 0 0 0 0 10h3"/></symbol>
-<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 2h4"/></symbol>
-<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></symbol>
-<symbol id="i-pen" viewBox="0 0 24 24"><path d="M5 19L19 5"/></symbol>
-<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
-<symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5"/></symbol>
-<symbol id="i-lines" viewBox="0 0 24 24"><path d="M4 6h16M4 11h16M4 16h10"/></symbol>
-<symbol id="i-flip" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 0 5.5 1.5M15 12a3 3 0 0 0-5.5-1.5"/></symbol>
-<symbol id="i-rot" viewBox="0 0 24 24"><rect x="6" y="7" width="12" height="10" rx="2"/><path d="M3 9a8 8 0 0 1 4-5M21 15a8 8 0 0 1-4 5M3 4v5h5M21 20v-5h-5"/></symbol>
-<symbol id="i-start" viewBox="0 0 24 24"><path d="M4 12h12M12 7l5 5-5 5M20 5v14"/></symbol>
-<symbol id="i-end" viewBox="0 0 24 24"><path d="M20 12H8M12 7l-5 5 5 5M4 5v14"/></symbol>
-<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
-<symbol id="i-frame" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M9 10v9"/></symbol>
-<symbol id="i-text" viewBox="0 0 24 24"><path d="M5 5h14M12 5v14"/></symbol>
-<symbol id="i-pdf" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M9 13h6M9 17h4"/></symbol>
-<symbol id="f-play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></symbol>
-<symbol id="f-doc" viewBox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="currentColor"/><path d="M8 12h8M8 16h8M8 8h4" stroke="#0F1A16" stroke-width="1.6" stroke-linecap="round" opacity=".55"/></symbol>
-<symbol id="f-photo" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3" fill="currentColor"/><circle cx="8" cy="9.5" r="2" fill="#0F1A16" opacity=".5"/><path d="M3 18l6-6 4 4 3-3 5 5" fill="none" stroke="#0F1A16" stroke-width="1.8" opacity=".5"/></symbol>
-<symbol id="f-mic" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="13" rx="4" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-<symbol id="f-video" viewBox="0 0 24 24"><rect x="2" y="5.5" width="14" height="13" rx="3" fill="currentColor"/><path d="M17 10l5-3v10l-5-3z" fill="currentColor"/></symbol>
-<symbol id="f-film" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4" stroke="#0F1A16" stroke-width="1.5" opacity=".5"/></symbol>
-<symbol id="f-house" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></symbol>
-<symbol id="f-drive" viewBox="0 0 24 24"><path d="M6 5h12l3 8v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5z" fill="currentColor"/><circle cx="17" cy="16.5" r="1.2" fill="#0F1A16"/></symbol>
-<symbol id="f-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="2" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="2" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="2" fill="currentColor"/></symbol>
-<symbol id="f-playc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M10 8.2v7.6l6-3.8z" fill="#1A2A24"/></symbol>
-<symbol id="i-msg" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
-<symbol id="i-cap" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M8 11h3M13 11h3M8 15h5"/></symbol>
-<symbol id="i-more" viewBox="0 0 24 24"><circle cx="6" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="18" cy="12" r="1.2"/></symbol>
-<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
-<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol></svg>
-<div class="lv">
-<section class="edit" id="edit">
-  <div class="lv-wrap sec-head center" style="text-align:center">
-    <div class="eyebrow" style="color:var(--video)">Film · Cut · Caption · Share</div>
-    <h2>Film it. Cut it.<br>Caption it. Share it.</h2>
-    <p class="lv-lead" style="max-width:640px;margin:14px auto 0">The real editing happens on your phone. Cut by hand, let Smart Cut take the pauses out, trim audio to the tenth of a second, add captions, then export in the right shape.</p>
-  </div>
-  <div class="lv-steps five auto" id="r-edit" tabindex="0" aria-label="Editing steps">
-    <article class="lv-step"><div class="lv-phone"><picture><source type="image/webp" srcset="/assets/img/b20-video.webp"><img decoding="async" loading="lazy" src="/assets/img/b20-video.jpg" alt="New video screen with the Record button and Reel, Story, Post and Teaching shapes" width="900" height="1957"></picture><i class="isl" aria-hidden="true"></i></div>
-      <span class="num" style="background:#FF8A5C">1</span><h3>Film it</h3><p>Pick the shape, tap Record, and read your script by the lens if you want it. Or bring a video in.</p></article>
-
-    <article class="lv-step"><div class="lv-phone"><div class="scr">
-      <div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-      <div class="hdr"><span class="bk">‹</span><b>Morning routine</b><span class="bk">⤴</span></div>
-      <div class="path"><span class="d"><i>✓</i>Record</span><span class="a"><i>2</i>Edit</span><span class=""><i>3</i>Captions</span><span class=""><i>4</i>Share</span></div>
-      <div class="prev short"><div class="vid"><div class="ovl">3 WAYS TO START<br>YOUR WEEK</div></div></div>
-      <div class="tline"><span><b>0:04.2</b> / 0:11.3</span><span>Tap a lane to edit it</span></div>
-      <div class="lanes">
-        <div><em style="color:#3B7DD8">Video</em><u style="left:0;width:100%;background:#3B7DD8"></u><i class="ph3"></i></div>
-        <div><em style="color:#E8703F">Titles</em><u style="left:8%;width:30%;background:#B84A26"></u></div>
-        <div><em style="color:#8F84F0">Captions</em><u style="left:0;width:100%;background:#5B4BC4"></u></div>
-        <div><em style="color:#4FB8CC">Photos</em><u style="left:62%;width:26%;background:#2B7586"></u></div>
-      </div>
-      <div class="dock"><span><i style="background:#2F9E6B"><svg class="i"><use href="#i-cut"/></svg></i>Smart Cut</span><span><i style="background:#3B7DD8"><svg class="i"><use href="#i-cut"/></svg></i>Cut</span><span><i style="background:#B84A26"><svg class="i"><use href="#i-text"/></svg></i>Titles</span><span><i style="background:#2B7586"><svg class="i"><use href="#i-photo"/></svg></i>Photos</span><span><i style="background:#5B4BC4"><svg class="i"><use href="#i-lines"/></svg></i>Captions</span></div>
-      <div class="nextc">Next: Captions ›</div>
-    </div></div>
-      <span class="num" style="background:#FF8A5C">2</span><h3>Edit it all together</h3><p>One screen with a lane for the video, titles, captions and photos. Tap a lane and the tool for it opens.</p></article>
-
-    <article class="lv-step"><div class="lv-phone"><div class="scr">
-      <div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-      <div class="hdr"><span class="bk">‹</span><b>Cut</b><span class="bk sv">Save</span></div>
-      <div class="path"><span class="d"><i>✓</i>Record</span><span class="a"><i>2</i>Edit</span><span class=""><i>3</i>Captions</span><span class=""><i>4</i>Share</span></div>
-      <div class="prev short"><div class="vid"><div class="ovl">3 WAYS TO START<br>YOUR WEEK</div></div></div>
-      <div class="tline"><span><b>0:04.2</b> / 0:11.3</span><span>Was 0:11.3</span></div>
-      <div class="ruler"><span>0:00</span><span>0:02</span><span>0:04</span><span>0:06</span><span>0:08</span><span>0:10</span></div>
-      <div class="strip"><span class="sp"></span><span class="ph"></span></div>
-      <div class="selr"><span>Selection <b>0:04.2 – 0:06.0</b></span><span>Length <b>0:01.8</b></span></div>
-      <div class="cutg"><span class="r">Remove part</span><span>Keep part</span><span>Cut before</span><span>Cut after</span></div>
-      <div class="cta-in blue"><svg class="i"><use href="#i-cut"/></svg>Cut here</div>
-    </div></div>
-      <span class="num" style="background:#5CA0FF">3</span><h3>Cut by hand</h3><p>Scrub the timeline, pick the part, then remove it or keep only that. Cut before or after the playhead in one tap.</p></article>
-
-    <article class="lv-step"><div class="lv-phone"><div class="scr">
-      <div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-      <div class="hdr"><span class="bk">‹</span><b>Smart Cut</b><span class="bk ghost"></span></div>
-      <div class="path"><span class="d"><i>✓</i>Record</span><span class="a"><i>2</i>Edit</span><span class=""><i>3</i>Captions</span><span class=""><i>4</i>Share</span></div>
-      <div class="sc-t">Find the cuts</div><div class="sc-s">Here's what Smart Cut found.</div>
-      <div class="sc-st"><div style="background:#C9502A"><b>3</b>pauses</div><div style="background:#178A5E"><b>0</b>um / euh</div><div style="background:#2F6BD8"><b>−0:04</b>shorter</div></div>
-      <div class="lbl"><span>Pauses to keep</span></div>
-      <div class="seg lv2"><span>Tight</span><span class="on">Natural</span><span>Relaxed</span></div>
-      <div class="len"><span>Length</span><b>0:11 → 0:08</b></div>
-      <div class="lbl"><span>Before</span><span>0:11</span></div>
-      <div class="fs"><span class="cutz" style="left:18%;width:9%">✂</span><span class="cutz" style="left:46%;width:12%">✂</span><span class="cutz" style="left:80%;width:10%">✂</span></div>
-      <div class="lbl"><span>After</span><span>0:08</span></div>
-      <div class="fs after"></div>
-      <div class="cta-in green"><svg class="i"><use href="#i-cut"/></svg>Cut 3 pauses</div>
-    </div></div>
-      <span class="num" style="background:#2EE67A">4</span><h3>Smart Cut</h3><p>On-device AI finds the pauses and the "um" and "euh". Choose Tight, Natural or Relaxed, then cut them in one tap.</p></article>
-<article class="lv-step"><div class="lv-phone"><div class="scr ev">
-      <div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>    <div class="hdr"><span class="bk">‹</span><b>Edit voice</b><span class="bk ghost"></span></div>    <div class="ev-n">Podcast intro</div><div class="ev-t"><span id="ev-cur">0:00</span> / 3:45</div>    <div class="wavebox" id="wave"><span class="h" style="left:-1.6cqw"></span><span class="h" style="right:-1.6cqw"></span><span class="ph2"></span></div>    <div class="tools"><span class="dimt"><svg class="i"><use href="#i-undo"/></svg>Undo</span><span class="dimt"><svg class="i"><use href="#i-redo"/></svg>Redo</span><span class="lv-play"><svg class="i f" style="font-size:7cqw"><use href="#i-play"/></svg></span><span><svg class="i"><use href="#i-cut"/></svg>Split</span><span class="del"><svg class="i"><use href="#i-trash"/></svg>Delete</span></div>    <div class="trim"><h4><svg class="i"><use href="#i-clock"/></svg>Trim by time</h4>
-        <div class="tg"><div><small>Start</small><div class="v live" id="tr-s">0:00.0</div></div><div><small>End</small><div class="v" id="tr-e">3:45.8</div></div>      <div class="b"><svg class="i"><use href="#i-start"/></svg> Start here</div><div class="b"><svg class="i"><use href="#i-end"/></svg> End here</div></div></div>    <div class="cta-in"><svg class="i"><use href="#i-dl"/></svg>Save as a new note</div>    <div class="cta-in ghost"><svg class="i"><use href="#i-share"/></svg>Share the audio</div>  </div></div>    <span class="num" style="background:#FF7CC4">+</span><h3>Trim audio by the digit</h3><p>Drag the handles or type the exact start and end, to a tenth of a second. Split, delete, save a clean new note.</p></article>
-    <article class="lv-step"><div class="lv-phone"><div class="scr">
-      <div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-      <div class="hdr"><span class="bk">‹</span><b>16 Nov 2026</b><span class="bk ghost"></span></div>
-      <div class="path"><span class="d"><i>✓</i>Record</span><span class="d"><i>✓</i>Edit</span><span class="a"><i>3</i>Captions</span><span class=""><i>4</i>Share</span></div>
-      <div class="capv"><div class="vid"><div class="capw" id="capw"><span>Three</span> <span>ways</span> <span>to</span> <span>start</span> <span>your</span> <span>week</span></div></div></div>
-      <div class="capon"><i><svg class="i"><use href="#i-lines"/></svg></i><div><b>Captions are on</b><small>English · As spoken</small></div><span class="tgl2"></span></div>
-      <div class="stl"><span>Bold</span><span>Pop</span><span class="on">Sunset</span></div>
-      <div class="chk"><svg class="i"><use href="#i-pen"/></svg><div><b>Check the words</b><small>Fix any word, languages and every style</small></div>›</div>
-      <div class="cta-in">Next: Share ›</div>
-    </div></div>
-      <span class="num" style="background:#B49CFF">5</span><h3>Captions</h3><p>On-device AI writes the words on screen as you speak, privately on your iPhone. Pick a style, check the words, and save a copy with captions drawn in.</p></article>
-
-    <article class="lv-step"><div class="lv-phone"><div class="scr">
-      <div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-      <div class="hdr"><span class="bk">‹</span><b>16 Nov 2026</b><span class="bk ghost"></span></div>
-      <div class="path"><span class="d"><i>✓</i>Record</span><span class="d"><i>✓</i>Edit</span><span class="d"><i>✓</i>Captions</span><span class="a"><i>4</i>Share</span></div>
-      <div class="rtg"><div class="rv"></div><div><h6>Ready to go</h6><small>Straight from the camera, as it was filmed.</small><em>✓ 2 of 4 steps done</em></div></div>
-      <div class="blk"><h5>Shape</h5>
-        <div class="shp4"><span class="on"><b>9:16</b>Reels</span><span><b>16:9</b>YouTube</span><span><b>1:1</b>Square</span><span><b>4:5</b>Feed</span></div></div>
-      <div class="sh-two"><span style="background:#4FE0A6;color:#06221A"><svg class="i"><use href="#i-dl"/></svg>Save to Photos</span><span style="background:#FF8A5C;color:#2A0F05"><svg class="i"><use href="#i-share"/></svg>Share</span></div>
-      <div class="sh-note">Share opens Instagram, WhatsApp, AirDrop, Messages, Files and more.</div>
-      <div class="blk q"><h5><svg class="i" style="color:#FF8A5C"><use href="#i-sun"/></svg>Quality · 1080p</h5>⌄</div>
-    </div></div>
-      <span class="num" style="background:#5CC8FF">6</span><h3>Share in the right shape</h3><p>Pick 9:16, 16:9, 1:1 or 4:5, then save to Photos or share straight to your apps.</p></article>
-  </div>
-  <div class="dots" data-for="r-edit"></div>
-</section>
-<section id="prompter">
-  <div class="lv-wrap sec-head center" style="text-align:center">
-    <div class="eyebrow" style="color:var(--script)">Teleprompter</div>
-    <h2>Read it by the lens.<br>Look like you know it by heart.</h2>
-    <p class="lv-lead" style="max-width:660px;margin:14px auto 0">Your script scrolls right under the camera while you film. Choose how much help you want, from a simple timer to voice-follow.</p>
-  </div>
-  <div class="lv-steps three auto" id="r-tp" tabindex="0" aria-label="Teleprompter screens">
-    <article class="lv-step"><div class="lv-phone"><div class="scr cam tp" id="tp">
-      <div class="sb"><span style="color:#fff">9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-      <div class="tp-top"><span class="circ">✕</span><span class="pillw">Instagram Reel</span><span class="tp-r"><span class="gear">⚙<sup>L2</sup></span><span class="circ"><svg class="i"><use href="#i-lines"/></svg></span></span></div>
-      <div class="est"><svg class="i"><use href="#i-clock"/></svg><div><small>Estimated · No target</small><b>2:07</b><em>406 words</em></div><div class="secbar" role="img" aria-label="Sections: Intro, Plan, Close"><span style="flex:24"><i></i>Intro</span><span style="flex:66"><i></i>Plan</span><span style="flex:10"><i></i>Close</span></div></div>
-      <div class="rec2"><span class="redpill"><i></i><span id="tp-t">0:01</span> / 3:00</span><span class="orpill"><span id="tp-left">2:59</span> left</span><span class="prog"><i id="tp-prog"></i></span></div>
-      <div class="tp-script"><div class="tp-scroll">
-        <p class="dc"><i>Intro 0:30</i></p><p>Hey everyone, welcome back.</p><p>Today I'm sharing three</p><p>simple ways to start</p><p>your week with focus.</p><p class="dc"><i>pause 2s</i></p><p class="dc"><i>Plan 1:30</i></p><p>Number one: plan it</p><p>on Sunday night.</p><p>Number two: one big</p><p>thing before lunch.</p><p class="dc"><i>pause 1s</i></p><p>Number three: protect</p><p>your mornings.</p><p class="dc"><i>Close 0:07</i></p><p>Save this for Monday.</p>
-        <span aria-hidden="true"><p class="dc"><i>Intro 0:30</i></p><p>Hey everyone, welcome back.</p><p>Today I'm sharing three</p><p>simple ways to start</p><p>your week with focus.</p><p class="dc"><i>pause 2s</i></p><p class="dc"><i>Plan 1:30</i></p><p>Number one: plan it</p><p>on Sunday night.</p><p>Number two: one big</p><p>thing before lunch.</p><p class="dc"><i>pause 1s</i></p><p>Number three: protect</p><p>your mornings.</p><p class="dc"><i>Close 0:07</i></p><p>Save this for Monday.</p></span>
-      </div></div>
-      <span class="lv-band" aria-hidden="true"></span>
-      <div class="vf"><svg class="i f" style="width:3.4cqw;height:3.4cqw"><use href="#f-mic"/></svg> Voice-follow <b>OFF</b></div>
-      <div class="ctl"><span class="an">🐢</span><span>Speed 3</span><span class="an">🐇</span><span class="lv-sm"><svg class="i f"><use href="#i-play"/></svg></span><span class="lv-sm">↻</span></div>
-      <div class="bot"><span class="hd">HD<small>60</small></span><button class="recb" id="recb" type="button" aria-label="Start or stop the demo recording"><i></i></button><span class="lv-flip"><svg class="i"><use href="#i-flip"/></svg></span></div>
-    </div></div>
-      <span class="num" style="background:#FFD85C">▶</span><h3>Your script, by the lens</h3><p>See the time and word count before you start. Tap record to try it: the timer and countdown appear.</p></article>
-
-    <article class="lv-step"><div class="lv-phone"><div class="scr cam">
-      <div class="lv-sheet"><div class="gr"></div>
-        <div class="tt">Teleprompter level<span class="pbtn">Done</span></div>
-        <div class="seg lv"><span class="y">1 Time</span><span class="g on">2 Delivery</span><span class="b">3 Smart</span></div>
-        <div class="lvl"><b><em style="background:#FFD43B;color:#1A1405">L1</em>Time</b>Reading time, target time, Fit speed and the recording clock.</div>
-        <div class="lvl on"><span class="ck">✓</span><b><em style="background:#2EE67A;color:#04210F">L2</em>Delivery</b>Pause marks, an eye-line band, section flags and voice-follow.</div>
-        <div class="lvl"><b><em style="background:#2F9BFF;color:#021A33">L3</em>Smart</b>Presets, French or English, and a pace learned from your takes.</div>
-        <div class="lvl"><div style="display:flex;gap:3cqw;align-items:center"><div><b>Eye-line band</b>Keeps the line you're reading in a bright band near the camera.</div><span class="tgl"></span></div>
-          <div style="display:flex;justify-content:space-between;margin-top:3cqw;color:#fff;font-weight:700">Band position<span style="color:#C3CCC7;font-weight:500">42 %</span></div><div class="slider"><i></i><b></b></div></div>
-      </div>
-    </div></div>
-      <span class="num" style="background:#FFD85C">L</span><h3>Three levels of help</h3><p>Time, Delivery or Smart. Add pause marks, an eye-line band and voice-follow when you want them.</p></article>
-
-    <article class="lv-step"><div class="lv-phone"><div class="scr cam">
-      <div class="sb"><span style="color:#fff">9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-      <div class="tp-top"><span class="circ">✕</span><span class="pillw">YouTube · 16:9</span><span class="tp-r"><span class="gear">⚙<sup>L2</sup></span><span class="circ"><svg class="i"><use href="#i-lines"/></svg></span></span></div>
-      <div class="rot"><svg class="i"><use href="#i-rot"/></svg><b>Turn your phone sideways</b><p>YouTube videos are wide (16:9). Record unlocks when the phone is on its side.</p></div>
-      <div class="bot"><span class="hd">HD<small>60</small></span><span class="recb" style="opacity:.5"><i></i></span><span class="lv-flip"><svg class="i"><use href="#i-flip"/></svg></span></div>
-    </div></div>
-      <span class="num" style="background:#FFD85C">⟳</span><h3>Every format, done right</h3><p>Pick Reel, TikTok, YouTube or a square post first. The camera guides you into the right shape.</p></article>
-  </div>
-  <div class="dots" data-for="r-tp"></div>
-</section>
-<section id="voice" style="background:linear-gradient(180deg,transparent,rgba(26,42,36,.6) 30%,transparent)">
-  <div class="lv-wrap split">
-    <div>
-      <div class="eyebrow" style="color:var(--audio)">Transcripts</div>
-      <h2>Speak it.<br>It's written out.</h2>
-      <p class="lv-lead">Record a voice note, a podcast or a video and get every word on the page, timed by paragraph. On-device AI does the writing, privately on your phone, in the languages it supports.</p>
-      <ul class="ticks">
-        <li style="--c:#FF7A4D">Tap a paragraph to hear it</li>
-        <li style="--c:#FFD85C">Hold it to play from there, fix the words or copy it</li>
-        <li style="--c:#5CC8FF">Share it all as text, a Word file or a PDF</li>
-      </ul>
-    </div>
-    <div>
-      <div class="duo voice-phones auto" id="r-voice" tabindex="0" aria-label="Recording, transcript and sharing screens; scroll to see all three">
-        <div><div class="lv-phone"><div class="scr" style="background:#18201E"><div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div><img decoding="async" loading="lazy" src="/assets/img/iphone-voice-recording-b21.jpg" alt="Voice recording in progress at 0:02, with pause and stop controls" width="297" height="578" style="position:absolute;left:0;top:50%;width:100%;height:auto;transform:translateY(-47%);clip-path:inset(3% 0 0 0)"></div></div><span class="cap">Recording in progress</span></div>
-        <div><div class="lv-phone"><div class="scr trx" id="trx">
-          <div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-          <div class="hdr"><span class="pbtn">Done</span><b>Transcript</b><span class="pbtn" style="padding:2.2cqw 2.6cqw"><svg class="i"><use href="#i-share"/></svg></span></div>
-          <div class="trrow"><span class="copyall"><svg class="i"><use href="#i-copy"/></svg>Copy all</span>Times<span class="tgo"></span><span class="redo">Redo</span></div>
-          <div class="trlang"><span class="tl">Translate</span><span class="lc">Français</span><span class="lc">Español</span><span class="lc">Deutsch</span><span class="lc more"><svg class="i"><use href="#i-globe"/></svg>More</span></div>
-          <div class="trhint">Tap a paragraph to hear it. Hold it to fix the words.</div>
-          <div class="paras">
-            <button class="para" type="button"><span class="ts"><svg class="i f"><use href="#f-playc"/></svg>[0:00]</span><span class="tx">Welcome back to the show. Quick one today.</span></button>
-            <button class="para" type="button"><span class="ts"><svg class="i f"><use href="#f-playc"/></svg>[0:06]</span><span class="tx">Here's the thing nobody tells you about posting every day. You don't need more ideas, you need a system. Write it once, film it with the script by the lens, and let the captions do the rest.</span></button>
-            <button class="para" type="button"><span class="ts"><svg class="i f"><use href="#f-playc"/></svg>[0:31]</span><span class="tx">Let's get into it.</span></button>
-          </div>
-          <div class="pop" id="pop" role="menu" aria-label="Paragraph actions"><div role="menuitem"><svg class="i f"><use href="#i-play"/></svg>Play from here</div><div role="menuitem"><svg class="i"><use href="#i-pen"/></svg>Fix the words</div><div role="menuitem"><svg class="i"><use href="#i-copy"/></svg>Copy</div></div>
-        </div></div><span class="cap">Hold a paragraph</span></div>
-
-        <div><div class="lv-phone"><div class="scr shw" id="shw">
-          <div class="sb"><span>9:41</span><i class="isl"></i><span class="ic">▂▄▆ ◠ ▮</span></div>
-          <div class="hdr"><span class="pbtn">Done</span><b>Share</b><span class="pbtn ghost"></span></div>
-          <div class="shbody">
-            <div class="shlab">What to share</div>
-            <div class="shchips" role="group" aria-label="What to share"><button type="button" class="shchip on" data-copy="Copy all">Original</button><button type="button" class="shchip" data-copy="Copy Français">Français</button><button type="button" class="shchip" data-copy="Copy both">Both side by side</button></div>
-            <div class="shlab">Quick send</div>
-            <div class="shsec"><div class="shrow"><span class="shtile"><svg class="i"><use href="#i-msg"/></svg></span><span class="shtx"><b>Send as text</b><small>Messages, WhatsApp, Mail</small></span><svg class="i shch"><use href="#i-chev"/></svg></div><div class="shrow"><span class="shtile"><svg class="i"><use href="#i-copy"/></svg></span><span class="shtx"><b>Copy</b><small>Paste it anywhere</small></span><svg class="i shch"><use href="#i-chev"/></svg></div></div>
-            <div class="shlab">Save as a file</div>
-            <div class="shsec"><div class="shrow"><span class="shtile"><svg class="i"><use href="#i-pdf"/></svg></span><span class="shtx"><b>PDF</b><small>A clean handout to print or send</small></span><svg class="i shch"><use href="#i-chev"/></svg></div><div class="shrow"><span class="shtile"><svg class="i"><use href="#i-doc"/></svg></span><span class="shtx"><b>Word doc</b><small>Opens in Word, Pages and Google Docs</small></span><svg class="i shch"><use href="#i-chev"/></svg></div><div class="shrow"><span class="shtile"><svg class="i"><use href="#i-cap"/></svg></span><span class="shtx"><b>Subtitles</b><small>An .srt file for captions on a video</small></span><svg class="i shch"><use href="#i-chev"/></svg></div><div class="shrow"><span class="shtile"><svg class="i"><use href="#i-lines"/></svg></span><span class="shtx"><b>Plain text file</b><small>A .txt file for anything</small></span><svg class="i shch"><use href="#i-chev"/></svg></div></div>
-            <div class="shlab">Everything else</div>
-            <div class="shsec"><div class="shrow"><span class="shtile"><svg class="i"><use href="#i-more"/></svg></span><span class="shtx"><b>More</b><small>AirDrop, Notes, Drive, Files</small></span><svg class="i shch"><use href="#i-chev"/></svg></div></div>
-          </div>
-          <button class="shbtn" id="shbtn" type="button"><svg class="i"><use href="#i-copy"/></svg><span id="shbtn-t">Copy all</span></button>
-        </div></div><span class="cap">Share as text, Word or PDF</span></div>
-      </div>
-      <p class="hold-hint">👆 <span><b>Try it:</b> hold a paragraph in the transcript. Swipe to see sharing.</span></p>
-    </div>
-  </div>
-</section>
-<section id="mac" style="background:linear-gradient(180deg,transparent,rgba(26,42,36,.6) 30%,transparent)">
-  <div class="lv-wrap" style="text-align:center">
-    <div class="eyebrow" style="color:var(--slides)">Transformation Studio for Mac</div>
-    <h2 style="font-size:clamp(32px,6vw,62px);line-height:1.05;margin-top:12px">The whole media team.<br>On one Mac.</h2>
-    <p class="lv-lead" style="max-width:660px;margin:16px auto 0">Video, audio and photo on a big screen: edit long videos into clips, record podcasts and voice-overs, caption everything. Included with your subscription.</p>
-    <div class="mac-tabs" role="tablist" aria-label="Mac screens"><button role="tab" aria-selected="true" data-i="0">Home</button><button role="tab" aria-selected="false" data-i="1">Video editor</button><button role="tab" aria-selected="false" data-i="2">Audio</button><button role="tab" aria-selected="false" data-i="3">Photo</button><button role="tab" aria-selected="false" data-i="4">Presentation</button><button role="tab" aria-selected="false" data-i="5">Slides</button><button role="tab" aria-selected="false" data-i="6">Auto captions</button><button role="tab" aria-selected="false" data-i="7">Scripts</button><button role="tab" aria-selected="false" data-i="8">New project</button></div>
-  </div>
-  <div class="mac-view"><div class="mac-track" id="mactrack" tabindex="0" aria-roledescription="carousel" aria-label="Mac screens"><figure class="mslide cur"><div class="lv-mac"><div class="lid"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-home-b21.jpg" srcset="/assets/img/mac-home-b21-900.jpg 900w, /assets/img/mac-home-b21.jpg 1800w" sizes="(min-width:1072px) 900px, 84vw" alt="Mac: Home" width="1800" height="1000"></picture></div><div class="base"></div></div><figcaption><b>Home</b> · Start a video, the teleprompter, a photo or audio from Home, and carry on right where you stopped.</figcaption></figure><figure class="mslide"><div class="lv-mac"><div class="lid"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-editor-b21.jpg" srcset="/assets/img/mac-editor-b21-900.jpg 900w, /assets/img/mac-editor-b21.jpg 1800w" sizes="(min-width:1072px) 900px, 84vw" alt="Mac: Video editor" width="1800" height="1118"></picture></div><div class="base"></div></div><figcaption><b>Video editor</b> · Switch between 9:16, 16:9, 1:1 and 4:5. Film with the teleprompter near the camera, or read it on your iPhone or iPad.</figcaption></figure><figure class="mslide"><div class="lv-mac"><div class="lid"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-audio-b21.jpg" srcset="/assets/img/mac-audio-b21-900.jpg 900w, /assets/img/mac-audio-b21.jpg 1800w" sizes="(min-width:1072px) 900px, 84vw" alt="Mac: Audio" width="1800" height="1118"></picture></div><div class="base"></div></div><figcaption><b>Audio</b> · Record a podcast or a talk, or bring in sound files and voice memos. Only the sound is kept.</figcaption></figure><figure class="mslide"><div class="lv-mac"><div class="lid"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-photo-b21.jpg" srcset="/assets/img/mac-photo-b21-900.jpg 900w, /assets/img/mac-photo-b21.jpg 1800w" sizes="(min-width:1072px) 900px, 84vw" alt="Mac: Photo" width="1800" height="1118"></picture></div><div class="base"></div></div><figcaption><b>Photo</b> · One photo or a collage: pick a layout, drop your photos in, add text and stickers, save the picture.</figcaption></figure><figure class="mslide"><div class="lv-mac"><div class="lid"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-presentation-b21.jpg" srcset="/assets/img/mac-presentation-b21-900.jpg 900w, /assets/img/mac-presentation-b21.jpg 1800w" sizes="(min-width:1072px) 900px, 84vw" alt="Mac: Presentation" width="1800" height="1118"></picture></div><div class="base"></div></div><figcaption><b>Presentation</b> · Build slides with titles, points, photos and video, write speaker notes, then press Present.</figcaption></figure><figure class="mslide"><div class="lv-mac"><div class="lid"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-slides-b21.jpg" srcset="/assets/img/mac-slides-b21-900.jpg 900w, /assets/img/mac-slides-b21.jpg 1800w" sizes="(min-width:1072px) 900px, 84vw" alt="Mac: Slides" width="1800" height="1118"></picture></div><div class="base"></div></div><figcaption><b>Slides</b> · Turn slides and screen recordings into a 16:9 video for YouTube, with voice-over and captions.</figcaption></figure><figure class="mslide"><div class="lv-mac"><div class="lid"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-captions-b21.jpg" srcset="/assets/img/mac-captions-b21-900.jpg 900w, /assets/img/mac-captions-b21.jpg 1800w" sizes="(min-width:1072px) 900px, 84vw" alt="Mac: Auto captions" width="1800" height="1118"></picture></div><div class="base"></div></div><figcaption><b>Auto captions</b> · Speech becomes animated subtitles, made privately on your Mac.</figcaption></figure><figure class="mslide"><div class="lv-mac"><div class="lid"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-scripts-b21.jpg" srcset="/assets/img/mac-scripts-b21-900.jpg 900w, /assets/img/mac-scripts-b21.jpg 1800w" sizes="(min-width:1072px) 900px, 84vw" alt="Mac: Scripts" width="1800" height="1118"></picture></div><div class="base"></div></div><figcaption><b>Scripts</b> · Write a script and use it in the teleprompter.</figcaption></figure><figure class="mslide"><div class="mac-solo"><div class="shot-card"><picture><img decoding="async" loading="lazy" src="/assets/img/mac-new-project-b21.jpg" alt="Mac: New project" width="1080" height="876"></picture></div></div><figcaption><b>New project</b> · Every project starts here: video, audio, presentation, slides, teleprompter or photo, in any of four shapes.</figcaption></figure></div><div class="dots" data-for="mactrack"></div></div>
-  <div class="lv-wrap grid4">
-    <div class="feat" style="--c:#FF8A5C"><span class="e" style="background:#5A2E20;color:#FF8A5C"><svg><use href="#f-video"/></svg></span><b>Long video to clips</b><span>Cut a long video into reels and shorts for the week.</span></div>
-    <div class="feat" style="--c:#FF7CC4"><span class="e" style="background:#5A2347;color:#FF7CC4"><svg><use href="#f-mic"/></svg></span><b>Podcasts &amp; voice-overs</b><span>Record, clean up the voice, add music, export the transcript.</span></div>
-    <div class="feat" style="--c:#5CC8FF"><span class="e" style="background:#1F4A66;color:#5CC8FF"><svg><use href="#f-photo"/></svg></span><b>Photo posts</b><span>Images with your words, sized for every platform.</span></div>
-    <div class="feat" style="--c:#5CE0A6"><span class="e" style="background:#1B4D3A;color:#5CE0A6"><svg><use href="#f-grid"/></svg></span><b>Private by design</b><span>Speech and captions run on your Mac.</span></div>
-  </div>
-</section>
+    <h2 class="h-lg">Try it right here.</h2>
+    <p class="lead" style="margin-top:16px">These are real screens from the studio as it is today, in Dark Forest and Light Sand. Tap the glowing areas to move through it, the way you would in the app.</p>
+<div class="ad-wrap">
+<div>
+<h3>On iPhone</h3>
+<div class="ad ad-iphone" data-ad data-look="dark">
+<div class="ad-tabs" role="group" aria-label="iPhone: jump to a screen">
+<button type="button" data-go="home" aria-pressed="false">Home</button>
+<button type="button" data-go="video" aria-pressed="false">Video</button>
+<button type="button" data-go="prompter" aria-pressed="false">Teleprompter</button>
+<button type="button" data-go="photo" aria-pressed="false">Photo</button>
+<button type="button" data-go="audio" aria-pressed="false">Audio</button>
+<button type="button" data-go="library" aria-pressed="false">Library</button>
+<button type="button" data-go="projects" aria-pressed="false">Connected Projects</button>
+<button type="button" data-go="ai" aria-pressed="false">Studio AI</button>
+<button type="button" data-go="multiply" aria-pressed="false">Multiply</button>
+</div>
+<div class="ad-frame"><div class="ad-screen" aria-live="polite">
+<div class="ad-s" data-id="home" data-name="Home" data-status="In testing now" data-st="" data-hint="Tap a studio, the project, or the bar at the bottom.">
+<img src="/assets/img/v12/iphone-home-dark.webp" data-base="/assets/img/v12/iphone-home-" alt="iPhone: Home" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:5%;top:36.8%;width:44%;height:13.6%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:51%;top:36.8%;width:44%;height:13.6%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:5%;top:51.5%;width:44%;height:13.7%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:51%;top:51.5%;width:44%;height:13.7%"></button>
+<button type="button" class="ad-tap" data-go="projects" aria-label="Open the Launch project" style="left:5%;top:75%;width:90%;height:7.6%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:25%;top:89.5%;width:16%;height:8.0%"></button>
+<button type="button" class="ad-tap" data-go="ai" aria-label="Open Studio AI" style="left:66%;top:89.5%;width:18%;height:8.0%"></button>
+</div>
+<div class="ad-s" data-id="video" data-name="Video" data-status="In testing now" data-st="" data-hint="Tap “Continue in…” to see where a video can go next." hidden>
+<img data-src="/assets/img/v12/iphone-video-dark.webp" data-base="/assets/img/v12/iphone-video-" alt="iPhone: Video" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:7.5%;top:10%;width:13.0%;height:6.5%"></button>
+<button type="button" class="ad-tap" data-go="video2" aria-label="Open Continue in" style="left:5%;top:69%;width:90%;height:5.6%"></button>
+</div>
+<div class="ad-s" data-id="video2" data-name="Video · Continue in…" data-status="Coming at launch" data-st="s2" data-hint="One video can carry on into Audio, Teleprompter, Photo or Studio AI." hidden>
+<img data-src="/assets/img/v12/iphone-video2-dark.webp" data-base="/assets/img/v12/iphone-video2-" alt="iPhone: Video · Continue in…" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:7.5%;top:10%;width:13.0%;height:6.5%"></button>
+<button type="button" class="ad-tap" data-go="back" aria-label="Close Continue in" style="left:5%;top:69%;width:90%;height:5.6%"></button>
+</div>
+<div class="ad-s" data-id="prompter" data-name="Teleprompter" data-status="In testing now" data-st="" data-hint="Tap the Launch folder." hidden>
+<img data-src="/assets/img/v12/iphone-prompter-dark.webp" data-base="/assets/img/v12/iphone-prompter-" alt="iPhone: Teleprompter" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:7.5%;top:10%;width:13.0%;height:6.5%"></button>
+<button type="button" class="ad-tap" data-go="prompter2" aria-label="Open the Launch folder" style="left:5%;top:62.6%;width:90%;height:5.4%"></button>
+</div>
+<div class="ad-s" data-id="prompter2" data-name="Teleprompter · a folder" data-status="In testing now" data-st="" data-hint="Scripts live in folders you name." hidden>
+<img data-src="/assets/img/v12/iphone-prompter2-dark.webp" data-base="/assets/img/v12/iphone-prompter2-" alt="iPhone: Teleprompter · a folder" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Back to Home" style="left:7.5%;top:10%;width:13.0%;height:6.5%"></button>
+<button type="button" class="ad-tap" data-go="back" aria-label="Back to folders" style="left:4%;top:44%;width:28%;height:4%"></button>
+</div>
+<div class="ad-s" data-id="photo" data-name="Photo" data-status="In testing now" data-st="" data-hint="Tap “All” to see a photo selected." hidden>
+<img data-src="/assets/img/v12/iphone-photo-dark.webp" data-base="/assets/img/v12/iphone-photo-" alt="iPhone: Photo" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:7.5%;top:10%;width:13.0%;height:6.5%"></button>
+<button type="button" class="ad-tap" data-go="photo2" aria-label="Show all photos" style="left:71%;top:38.7%;width:25%;height:4.7%"></button>
+</div>
+<div class="ad-s" data-id="photo2" data-name="Photo · selected" data-status="Coming at launch" data-st="s2" data-hint="The studio offers a next step. You decide." hidden>
+<img data-src="/assets/img/v12/iphone-photo2-dark.webp" data-base="/assets/img/v12/iphone-photo2-" alt="iPhone: Photo · selected" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Back to Home" style="left:7.5%;top:10%;width:13.0%;height:6.5%"></button>
+<button type="button" class="ad-tap" data-go="back" aria-label="Back to folders" style="left:4%;top:38.7%;width:33%;height:4.7%"></button>
+</div>
+<div class="ad-s" data-id="audio" data-name="Audio" data-status="In testing now" data-st="" data-hint="Record, import or transcribe. Tap back to return." hidden>
+<img data-src="/assets/img/v12/iphone-audio-dark.webp" data-base="/assets/img/v12/iphone-audio-" alt="iPhone: Audio" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:7.5%;top:10%;width:13.0%;height:6.5%"></button>
+</div>
+<div class="ad-s" data-id="library" data-name="Library" data-status="In testing now" data-st="" data-hint="Everything you made, by kind. Tap one, or the project." hidden>
+<img data-src="/assets/img/v12/iphone-library-dark.webp" data-base="/assets/img/v12/iphone-library-" alt="iPhone: Library" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Videos" style="left:5%;top:16%;width:90%;height:7.2%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photos" style="left:5%;top:24.4%;width:90%;height:7.3%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:5%;top:32.8%;width:90%;height:7.4%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Scripts" style="left:5%;top:41.2%;width:90%;height:7.5%"></button>
+<button type="button" class="ad-tap" data-go="projects" aria-label="Open the Launch project" style="left:5%;top:54.8%;width:90%;height:7.8%"></button>
+<button type="button" class="ad-tap" data-go="home" aria-label="Go Home" style="left:8%;top:89.5%;width:16%;height:8.0%"></button>
+<button type="button" class="ad-tap" data-go="ai" aria-label="Open Studio AI" style="left:66%;top:89.5%;width:18%;height:8.0%"></button>
+</div>
+<div class="ad-s" data-id="projects" data-name="Connected Projects" data-status="Coming at launch" data-st="s2" data-hint="One project holds the video, script and photo. Tap “Multiply your content”." hidden>
+<img data-src="/assets/img/v12/iphone-projects-dark.webp" data-base="/assets/img/v12/iphone-projects-" alt="iPhone: Connected Projects" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:3%;top:8.5%;width:12%;height:6.0%"></button>
+<button type="button" class="ad-tap" data-go="multiply" aria-label="Multiply your content" style="left:5%;top:78.2%;width:90%;height:6.4%"></button>
+</div>
+<div class="ad-s" data-id="ai" data-name="Studio AI" data-status="Arriving in stages" data-st="s3" data-hint="Tap Let’s Create or Multiply your content." hidden>
+<img data-src="/assets/img/v12/iphone-ai-dark.webp" data-base="/assets/img/v12/iphone-ai-" alt="iPhone: Studio AI" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="create" aria-label="Open Let’s Create" style="left:5%;top:22.5%;width:90%;height:7.7%"></button>
+<button type="button" class="ad-tap" data-go="multiply" aria-label="Open Multiply" style="left:5%;top:69.4%;width:90%;height:8.0%"></button>
+<button type="button" class="ad-tap" data-go="home" aria-label="Go Home" style="left:8%;top:89.5%;width:16%;height:8.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:25%;top:89.5%;width:16%;height:8.0%"></button>
+</div>
+<div class="ad-s" data-id="create" data-name="Let’s Create" data-status="Arriving in stages" data-st="s3" data-hint="An optional place to start with your own message." hidden>
+<img data-src="/assets/img/v12/iphone-create-dark.webp" data-base="/assets/img/v12/iphone-create-" alt="iPhone: Let’s Create" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:3%;top:8.5%;width:12%;height:6.0%"></button>
+</div>
+<div class="ad-s" data-id="multiply" data-name="Multiply" data-status="Arriving in stages" data-st="s3" data-hint="Tap “Welcome video” to choose it." hidden>
+<img data-src="/assets/img/v12/iphone-multiply-dark.webp" data-base="/assets/img/v12/iphone-multiply-" alt="iPhone: Multiply" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:3%;top:10%;width:12%;height:6%"></button>
+<button type="button" class="ad-tap" data-go="m2" aria-label="Choose Welcome video" style="left:5%;top:27.6%;width:90%;height:8.0%"></button>
+</div>
+<div class="ad-s" data-id="m2" data-name="Multiply · choose results" data-status="Arriving in stages" data-st="s3" data-hint="Tap the list to pick two results." hidden>
+<img data-src="/assets/img/v12/iphone-m2-dark.webp" data-base="/assets/img/v12/iphone-m2-" alt="iPhone: Multiply · choose results" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:3%;top:10%;width:12%;height:6%"></button>
+<button type="button" class="ad-tap" data-go="m3" aria-label="Pick results" style="left:5%;top:40.4%;width:90%;height:32.2%"></button>
+</div>
+<div class="ad-s" data-id="m3" data-name="Multiply · two chosen" data-status="Arriving in stages" data-st="s3" data-hint="Tap “Preview results”." hidden>
+<img data-src="/assets/img/v12/iphone-m3-dark.webp" data-base="/assets/img/v12/iphone-m3-" alt="iPhone: Multiply · two chosen" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:3%;top:10%;width:12%;height:6%"></button>
+<button type="button" class="ad-tap" data-go="m4" aria-label="Preview results" style="left:5%;top:87.8%;width:90%;height:6.8%"></button>
+</div>
+<div class="ad-s" data-id="m4" data-name="Multiply · sample results" data-status="Arriving in stages" data-st="s3" data-hint="The app itself says these are illustrative drafts. Tap “Review handoff”." hidden>
+<img data-src="/assets/img/v12/iphone-m4-dark.webp" data-base="/assets/img/v12/iphone-m4-" alt="iPhone: Multiply · sample results" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:3%;top:10%;width:12%;height:6%"></button>
+<button type="button" class="ad-tap" data-go="m5" aria-label="Review handoff" style="left:5%;top:55.4%;width:55%;height:4.2%"></button>
+</div>
+<div class="ad-s" data-id="m5" data-name="Multiply · handoff" data-status="Arriving in stages" data-st="s3" data-hint="Nothing moves until you say so. Tap “Open studio preview”." hidden>
+<img data-src="/assets/img/v12/iphone-m5-dark.webp" data-base="/assets/img/v12/iphone-m5-" alt="iPhone: Multiply · handoff" width="520" height="1131" decoding="async">
+<button type="button" class="ad-tap" data-go="back" aria-label="Back" style="left:3%;top:10%;width:12%;height:6%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open studio preview" style="left:5%;top:69.8%;width:90%;height:5.8%"></button>
+<button type="button" class="ad-tap" data-go="back" aria-label="Cancel" style="left:5%;top:77.4%;width:25%;height:3.2%"></button>
+</div>
+</div></div>
+<div class="ad-bar"><p class="ad-now"><b class="ad-name"></b> <span class="chip-st ad-chip"></span></p><p class="ad-hint"></p><div class="ad-ctl"><button type="button" class="btn btn-quiet btn-sm" data-go="back">Back</button><button type="button" class="btn btn-quiet btn-sm" data-go="home">Start again</button><button type="button" class="btn btn-quiet btn-sm ad-look" aria-pressed="false">Light Sand look</button><button type="button" class="btn btn-quiet btn-sm ad-hints" aria-pressed="true">Show where to tap</button></div></div>
+</div>
+</div>
+<div>
+<h3>On Mac</h3>
+<div class="ad ad-mac" data-ad data-look="dark">
+<div class="ad-tabs" role="group" aria-label="Mac: jump to a screen">
+<button type="button" data-go="home" aria-pressed="false">Home</button>
+<button type="button" data-go="video" aria-pressed="false">Video</button>
+<button type="button" data-go="prompter" aria-pressed="false">Teleprompter</button>
+<button type="button" data-go="photo" aria-pressed="false">Photo</button>
+<button type="button" data-go="audio" aria-pressed="false">Audio</button>
+<button type="button" data-go="slides" aria-pressed="false">Slides</button>
+<button type="button" data-go="thoughts" aria-pressed="false">My Thoughts</button>
+<button type="button" data-go="connected" aria-pressed="false">Connected Projects</button>
+<button type="button" data-go="library" aria-pressed="false">Library</button>
+</div>
+<p class="ad-swipe">Swipe sideways inside the Mac to see the whole screen.</p>
+<div class="ad-frame" tabindex="0" role="region" aria-label="Mac screen"><div class="ad-screen" aria-live="polite">
+<div class="ad-s" data-id="home" data-name="Home" data-status="In testing now" data-st="" data-hint="Tap a studio tile, or anything in the sidebar.">
+<img src="/assets/img/v12/mac-home-dark.webp" data-base="/assets/img/v12/mac-home-" alt="Mac: Home" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:19.4%;top:55.4%;width:15.0%;height:21.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:35.2%;top:55.4%;width:15.4%;height:21.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:51%;top:55.4%;width:15.4%;height:21.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:66.8%;top:55.4%;width:15.4%;height:21.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:82.6%;top:55.4%;width:15.4%;height:21.0%"></button>
+</div>
+<div class="ad-s" data-id="video" data-name="Video" data-status="In testing now" data-st="" data-hint="Tap Record, or the Video Studio sample." hidden>
+<img data-src="/assets/img/v12/mac-video-dark.webp" data-base="/assets/img/v12/mac-video-" alt="Mac: Video" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video2" aria-label="Open the video editor" style="left:19.4%;top:26.2%;width:26.0%;height:6.6%"></button>
+<button type="button" class="ad-tap" data-go="video2" aria-label="Open Video Studio sample" style="left:39.2%;top:54%;width:18.4%;height:22%"></button>
+</div>
+<div class="ad-s" data-id="video2" data-name="Video · editor" data-status="In testing now" data-st="" data-hint="A full timeline. Tap the Smart tool on the left rail, or the Home tab." hidden>
+<img data-src="/assets/img/v12/mac-video2-dark.webp" data-base="/assets/img/v12/mac-video2-" alt="Mac: Video · editor" width="1440" height="870" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Home tab" style="left:4.6%;top:0%;width:7.8%;height:4.2%"></button>
+<button type="button" class="ad-tap" data-go="video3" aria-label="Open Smart tools" style="left:0.3%;top:30.4%;width:4.1%;height:5.4%"></button>
+</div>
+<div class="ad-s" data-id="video3" data-name="Video · Smart Cut" data-status="In testing now" data-st="" data-hint="Smart Cut takes out pauses and ums. Tap the Home tab to go back." hidden>
+<img data-src="/assets/img/v12/mac-video3-dark.webp" data-base="/assets/img/v12/mac-video3-" alt="Mac: Video · Smart Cut" width="1440" height="870" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Home tab" style="left:4.6%;top:0%;width:7.8%;height:4.2%"></button>
+<button type="button" class="ad-tap" data-go="video2" aria-label="Back to Media" style="left:0.3%;top:17%;width:4.1%;height:6%"></button>
+</div>
+<div class="ad-s" data-id="prompter" data-name="Teleprompter" data-status="In testing now" data-st="" data-hint="Tap “New script” or the first script." hidden>
+<img data-src="/assets/img/v12/mac-prompter-dark.webp" data-base="/assets/img/v12/mac-prompter-" alt="Mac: Teleprompter" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter2" aria-label="New script" style="left:19.4%;top:26.2%;width:26.0%;height:6.6%"></button>
+<button type="button" class="ad-tap" data-go="prompter2" aria-label="Open Teleprompter sample" style="left:19.4%;top:54%;width:19.0%;height:22%"></button>
+</div>
+<div class="ad-s" data-id="prompter2" data-name="Teleprompter · writing" data-status="In testing now" data-st="" data-hint="Write with pause and smile marks. Tap the Home tab to go back." hidden>
+<img data-src="/assets/img/v12/mac-prompter2-dark.webp" data-base="/assets/img/v12/mac-prompter2-" alt="Mac: Teleprompter · writing" width="1440" height="870" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Home tab" style="left:4.6%;top:0%;width:7.8%;height:4.2%"></button>
+</div>
+<div class="ad-s" data-id="photo" data-name="Photo" data-status="In testing now" data-st="" data-hint="One photo, a collage or a template. Use the sidebar to move on." hidden>
+<img data-src="/assets/img/v12/mac-photo-dark.webp" data-base="/assets/img/v12/mac-photo-" alt="Mac: Photo" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+</div>
+<div class="ad-s" data-id="audio" data-name="Audio" data-status="In testing now" data-st="" data-hint="Tap Record, or the first recording." hidden>
+<img data-src="/assets/img/v12/mac-audio-dark.webp" data-base="/assets/img/v12/mac-audio-" alt="Mac: Audio" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio2" aria-label="Open the audio editor" style="left:19.4%;top:26.2%;width:26.0%;height:6.6%"></button>
+<button type="button" class="ad-tap" data-go="audio2" aria-label="Open Sunday talk" style="left:19.4%;top:54%;width:19.0%;height:22%"></button>
+</div>
+<div class="ad-s" data-id="audio2" data-name="Audio · editor" data-status="In testing now" data-st="" data-hint="The recording, its words and its timeline. Tap the Home tab to go back." hidden>
+<img data-src="/assets/img/v12/mac-audio2-dark.webp" data-base="/assets/img/v12/mac-audio2-" alt="Mac: Audio · editor" width="1440" height="870" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Home tab" style="left:4.6%;top:0%;width:7.8%;height:4.2%"></button>
+</div>
+<div class="ad-s" data-id="slides" data-name="Slides" data-status="In testing now" data-st="" data-hint="Tap “New presentation” or the first talk." hidden>
+<img data-src="/assets/img/v12/mac-slides-dark.webp" data-base="/assets/img/v12/mac-slides-" alt="Mac: Slides" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides2" aria-label="New presentation" style="left:19.4%;top:26.2%;width:38.6%;height:6.6%"></button>
+<button type="button" class="ad-tap" data-go="slides2" aria-label="Open Sunday talk" style="left:19.4%;top:54%;width:19.0%;height:22%"></button>
+</div>
+<div class="ad-s" data-id="slides2" data-name="Slides · editor" data-status="In testing now" data-st="" data-hint="Tap the second slide on the left." hidden>
+<img data-src="/assets/img/v12/mac-slides2-dark.webp" data-base="/assets/img/v12/mac-slides2-" alt="Mac: Slides · editor" width="1440" height="870" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Home tab" style="left:4.6%;top:0%;width:7.8%;height:4.2%"></button>
+<button type="button" class="ad-tap" data-go="slides3" aria-label="Open slide two" style="left:0.8%;top:26.6%;width:12.6%;height:11.0%"></button>
+</div>
+<div class="ad-s" data-id="slides3" data-name="Slides · text" data-status="In testing now" data-st="" data-hint="Edit the words on the slide. Tap the Home tab to go back." hidden>
+<img data-src="/assets/img/v12/mac-slides3-dark.webp" data-base="/assets/img/v12/mac-slides3-" alt="Mac: Slides · text" width="1440" height="870" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Home tab" style="left:4.6%;top:0%;width:7.8%;height:4.2%"></button>
+<button type="button" class="ad-tap" data-go="slides2" aria-label="Open slide one" style="left:0.8%;top:14.6%;width:12.6%;height:11.4%"></button>
+</div>
+<div class="ad-s" data-id="thoughts" data-name="My Thoughts" data-status="Coming at launch" data-st="s2" data-hint="Voice, written, photo and link thoughts in one list." hidden>
+<img data-src="/assets/img/v12/mac-thoughts-dark.webp" data-base="/assets/img/v12/mac-thoughts-" alt="Mac: My Thoughts" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+</div>
+<div class="ad-s" data-id="connected" data-name="Connected Projects" data-status="Coming at launch" data-st="s2" data-hint="Every creation for one message, in one place." hidden>
+<img data-src="/assets/img/v12/mac-connected-dark.webp" data-base="/assets/img/v12/mac-connected-" alt="Mac: Connected Projects" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+</div>
+<div class="ad-s" data-id="talks" data-name="Talks" data-status="Coming at launch" data-st="s2" data-hint="One talk holds its slides, video, audio and pictures." hidden>
+<img data-src="/assets/img/v12/mac-talks-dark.webp" data-base="/assets/img/v12/mac-talks-" alt="Mac: Talks" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+</div>
+<div class="ad-s" data-id="library" data-name="Library" data-status="In testing now" data-st="" data-hint="Everything you make, by studio and folder." hidden>
+<img data-src="/assets/img/v12/mac-library-dark.webp" data-base="/assets/img/v12/mac-library-" alt="Mac: Library" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+</div>
+<div class="ad-s" data-id="recent" data-name="Recent" data-status="In testing now" data-st="" data-hint="Pick up where you stopped." hidden>
+<img data-src="/assets/img/v12/mac-recent-dark.webp" data-base="/assets/img/v12/mac-recent-" alt="Mac: Recent" width="1440" height="902" decoding="async">
+<button type="button" class="ad-tap" data-go="home" aria-label="Open Home" style="left:0.6%;top:16.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="recent" aria-label="Open Recent" style="left:0.6%;top:20.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="library" aria-label="Open Library" style="left:0.6%;top:24.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="thoughts" aria-label="Open My Thoughts" style="left:0.6%;top:32.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="connected" aria-label="Open Connected Projects" style="left:0.6%;top:36.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="talks" aria-label="Open Talks" style="left:0.6%;top:40.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="video" aria-label="Open Video" style="left:0.6%;top:48.5%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="prompter" aria-label="Open Teleprompter" style="left:0.6%;top:52.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="photo" aria-label="Open Photo" style="left:0.6%;top:56.8%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="audio" aria-label="Open Audio" style="left:0.6%;top:61.1%;width:16.0%;height:4.0%"></button>
+<button type="button" class="ad-tap" data-go="slides" aria-label="Open Slides" style="left:0.6%;top:65.4%;width:16.0%;height:4.0%"></button>
+</div>
+</div></div>
+<div class="ad-bar"><p class="ad-now"><b class="ad-name"></b> <span class="chip-st ad-chip"></span></p><p class="ad-hint"></p><div class="ad-ctl"><button type="button" class="btn btn-quiet btn-sm" data-go="back">Back</button><button type="button" class="btn btn-quiet btn-sm" data-go="home">Start again</button><button type="button" class="btn btn-quiet btn-sm ad-look" aria-pressed="false">Light Sand look</button><button type="button" class="btn btn-quiet btn-sm ad-hints" aria-pressed="true">Show where to tap</button></div></div>
+</div>
+</div>
 </div>
 
+    <p class="fine" style="margin-top:22px">Captures from the approved test build. Sample names and projects are test data. Editing tools open in the app, not on this page.</p>
+  </div>
+</section>
 
 <section class="band" id="assist">
   <div class="wrap">
@@ -517,6 +608,5 @@
   </div>
 </footer>
 <script src="/assets/js/growth.js"></script>
-<script src="/assets/js/site.js"></script>
 </body>
 </html>

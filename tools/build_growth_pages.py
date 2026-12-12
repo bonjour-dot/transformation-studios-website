@@ -41,7 +41,7 @@ AUDIENCES = [
 
 
 def head(title, desc, path, demos=False):
-    demo_css = '\n<link rel="stylesheet" href="/assets/css/live-demos.css">' if demos else ""
+    demo_css = ""
     url = ORIGIN + path
     t, d = html.escape(title), html.escape(desc)
     return f"""<!DOCTYPE html>
@@ -96,7 +96,7 @@ def nav(home):
 
 
 def footer(home):
-    demo_js = '\n<script src="/assets/js/site.js"></script>' if home else ""
+    demo_js = ""
     p = "" if home else "/"
     aud = "".join(f'<a href="/{s}/">{n}</a>' for s, n, _, _ in AUDIENCES)
     return f"""<footer>
@@ -137,7 +137,7 @@ def signup(colour="var(--accent)", line="Join the launch list and we'll send you
 """
 
 
-DEMOS = (Path(__file__).resolve().parent / "partials" / "live-demos.html").read_text(encoding="utf-8")
+DEMOS = (Path(__file__).resolve().parent / "partials" / "app-demo.html").read_text(encoding="utf-8")
 
 
 def home():
@@ -272,14 +272,14 @@ def home():
   </div>
 </section>
 
-<section class="band" id="try" style="padding-bottom:0">
+<section class="band" id="try">
   <div class="wrap">
-    <h2>Try it right here.</h2>
-    <p class="lead">These screens are live. Swipe the phones, tap record on the teleprompter, hold a paragraph in the transcript, and turn through the Mac.</p>
-    <p style="margin-top:14px">{READY}</p>
+    <h2 class="h-lg">Try it right here.</h2>
+    <p class="lead" style="margin-top:16px">These are real screens from the studio as it is today, in Dark Forest and Light Sand. Tap the glowing areas to move through it, the way you would in the app.</p>
+{DEMOS}
+    <p class="fine" style="margin-top:22px">Captures from the approved test build. Sample names and projects are test data. Editing tools open in the app, not on this page.</p>
   </div>
 </section>
-{DEMOS}
 
 <section class="band" id="assist">
   <div class="wrap">

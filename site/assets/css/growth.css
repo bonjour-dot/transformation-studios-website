@@ -319,3 +319,55 @@ footer{padding:64px 0 40px;border-top:1px solid #24382F;background:var(--bar);co
 footer .foot a,footer .legal-line a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:transparent}
 footer a:hover{text-decoration-color:currentColor}
 .foot .foot-h{font-family:"DM Sans",sans-serif;font-size:14px;font-weight:700;color:var(--text);margin:0 0 10px;letter-spacing:0}
+
+/* Tappable app demos (tools/build_app_demo.py). Real captures; tap areas move between them. */
+.ad-wrap{display:grid;gap:64px;margin-top:40px}
+.ad-wrap h3{margin-bottom:16px}
+.ad{display:grid;gap:18px}
+.ad-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.ad-tabs button{font:600 14.5px/1 "DM Sans",sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--border);border-radius:999px;padding:10px 15px;cursor:pointer}
+.ad-tabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.ad-screen{position:relative;overflow:hidden;background:#0F1A16}
+.ad[data-look="light"] .ad-screen{background:#EDE4D3}
+.ad-s{position:relative}
+.ad-s img{display:block;width:100%;height:auto}
+.ad-tap{position:absolute;background:transparent;border:0;padding:0;border-radius:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ad-tap:hover{background:rgba(255,122,77,.14)}
+.ad-tap:focus-visible{outline:3px solid var(--photo);outline-offset:1px}
+.ad[data-hints="on"] .ad-tap{box-shadow:inset 0 0 0 2px rgba(255,122,77,.95);animation:adpulse 1.8s ease-in-out infinite}
+.ad[data-hints="on"][data-look="light"] .ad-tap{box-shadow:inset 0 0 0 2px #AD4430}
+@keyframes adpulse{50%{box-shadow:inset 0 0 0 2px rgba(255,122,77,.25)}}
+@media (prefers-reduced-motion:reduce){.ad[data-hints="on"] .ad-tap{animation:none}}
+.ad-bar{display:grid;gap:10px}
+.ad-now{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-family:"Fraunces",serif;font-size:22px;line-height:1.15}
+.ad-hint{color:var(--muted);max-width:46ch;min-height:3.1em}
+.ad-ctl{display:flex;flex-wrap:wrap;gap:8px}
+.ad-ctl .btn[aria-pressed="true"]{background:var(--raised);border-color:var(--accent)}
+/* iPhone: phone on the left, controls on the right */
+.ad-iphone{grid-template-columns:minmax(0,300px) minmax(0,1fr);grid-template-areas:"frame tabs" "frame bar";column-gap:44px;align-content:start;justify-content:start}
+.ad-iphone .ad-tabs{grid-area:tabs;align-self:end}
+.ad-iphone .ad-bar{grid-area:bar;align-self:start}
+.ad-iphone .ad-frame{grid-area:frame;border:9px solid #05090A;outline:2px solid var(--border);border-radius:44px;overflow:hidden;background:#05090A}
+.ad-iphone .ad-screen{border-radius:35px;aspect-ratio:1206/2622}
+/* Mac: a lid and a base */
+.ad-mac .ad-frame{border:10px solid #05090A;border-bottom-width:14px;outline:2px solid var(--border);border-radius:16px 16px 6px 6px;overflow:hidden;background:#05090A;position:relative}
+.ad-mac .ad-screen{aspect-ratio:1440/902}
+.ad-mac .ad-tap{border-radius:6px}
+.ad-mac::after{content:"";display:block;height:12px;margin:-18px -3% 0;border-radius:0 0 14px 14px;background:linear-gradient(#3A5247,#1E2E28);order:1}
+.ad-mac .ad-bar{order:2}
+@media (max-width:760px){
+  .ad-iphone{grid-template-columns:1fr;grid-template-areas:"tabs" "frame" "bar";justify-items:start}
+  .ad-iphone .ad-frame{width:min(300px,100%);justify-self:center}
+  .ad-tabs{flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:4px}
+  .ad-tabs button{white-space:nowrap;flex:none}
+  .ad-mac .ad-frame{border-width:5px;border-bottom-width:8px;border-radius:10px 10px 4px 4px}
+  .ad-hint{min-height:0}
+}
+/* Small screens: keep the Mac big enough to tap; it scrolls sideways inside its frame. */
+.ad-swipe{display:none;color:var(--muted);font-size:14.5px}
+@media (max-width:760px){
+  .ad-mac .ad-frame{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .ad-mac .ad-screen{width:760px;max-width:none}
+  .ad-mac::after{display:none}
+  .ad-swipe{display:block}
+}

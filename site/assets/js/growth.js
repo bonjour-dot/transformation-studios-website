@@ -69,3 +69,45 @@
     f.addEventListener("submit", function (e) { e.preventDefault(); f.closest(".signup").classList.add("sent"); });
   });
 })();
+
+// Tappable app demos: every screen is a real capture; tap areas, tabs and Back move between them.
+(function () {
+  document.querySelectorAll("[data-ad]").forEach(function (ad) {
+    var screens = {}, stack = [], cur = null;
+    ad.querySelectorAll(".ad-s").forEach(function (s) { screens[s.getAttribute("data-id")] = s; });
+    var name = ad.querySelector(".ad-name"), chip = ad.querySelector(".ad-chip"), hint = ad.querySelector(".ad-hint");
+    var lookBtn = ad.querySelector(".ad-look"), hintBtn = ad.querySelector(".ad-hints"), tabs = ad.querySelectorAll(".ad-tabs button");
+    function look() { return ad.getAttribute("data-look"); }
+    function load(s) { var i = s.querySelector("img"), u = i.getAttribute("data-base") + look() + ".webp"; if (i.getAttribute("src") !== u) i.setAttribute("src", u); }
+    function warm(s) { s.querySelectorAll(".ad-tap").forEach(function (t) { var n = screens[t.getAttribute("data-go")]; if (n) { var im = new Image(); im.src = n.querySelector("img").getAttribute("data-base") + look() + ".webp"; } }); }
+    function show(id, push, focus) {
+      var s = screens[id]; if (!s || s === cur) return;
+      if (cur) { if (push) stack.push(cur.getAttribute("data-id")); cur.hidden = true; }
+      load(s); s.hidden = false; cur = s;
+      name.textContent = s.getAttribute("data-name");
+      chip.textContent = s.getAttribute("data-status"); chip.className = "chip-st ad-chip " + s.getAttribute("data-st");
+      hint.textContent = s.getAttribute("data-hint");
+      tabs.forEach(function (t) { var g = t.getAttribute("data-go"); t.setAttribute("aria-pressed", id === g || id.replace(/\d+$/, "") === g ? "true" : "false"); });
+      warm(s);
+      if (focus) { var f = s.querySelector(".ad-tap"); if (f) f.focus({ preventScroll: true }); }
+    }
+    function go(target, viaTap) {
+      if (target === "back") { var p = stack.pop(); if (p) { var c = cur; show(p, false, viaTap); } else if (cur.getAttribute("data-id") !== "home") show("home", false, viaTap); return; }
+      if (target === "home" && !viaTap) stack = [];
+      show(target, true, viaTap);
+    }
+    ad.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-go]"); if (!b || !ad.contains(b)) return;
+      go(b.getAttribute("data-go"), b.classList.contains("ad-tap"));
+    });
+    lookBtn.addEventListener("click", function () {
+      var light = look() !== "light"; ad.setAttribute("data-look", light ? "light" : "dark");
+      lookBtn.setAttribute("aria-pressed", light ? "true" : "false"); load(cur); warm(cur);
+    });
+    hintBtn.addEventListener("click", function () {
+      var on = ad.getAttribute("data-hints") !== "on"; ad.setAttribute("data-hints", on ? "on" : "off"); hintBtn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    ad.setAttribute("data-hints", "on");
+    var first = ad.querySelector(".ad-s"); cur = null; first.hidden = true; show(first.getAttribute("data-id"), false, false);
+  });
+})();
