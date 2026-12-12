@@ -145,6 +145,37 @@ def signup(colour="var(--accent)", line="Join the launch list and we'll send you
 
 
 PARTIALS = Path(__file__).resolve().parent / "partials"
+# Founder story (TS-WEB-GROWTH-002 task 6). Leave both as None to keep the current, approved text and no photo.
+# words: Ryan's own paragraphs, as a list of plain-text strings; they replace the paragraph under the heading.
+# photo: a file name in site/assets/img/founder/ (portrait, 4:5, 1200 x 1500 px, JPEG or WebP). Give a new
+#        photo a new file name: images are cached for a year. photo_alt describes the picture in a few words.
+# The heading and the "purchase, not a donation" line always stay.
+FOUNDER = {"words": None, "photo": None, "photo_alt": ""}
+
+
+def founder():
+    words = FOUNDER["words"] or ["Transformation Studio is made by Ryan Caley, a South African living in Toulouse, France, where he and his family serve as missionaries. He built the studio he needed: one place to take a message from a thought to something people can watch."]
+    paras = "\n    ".join(f'<p class="lead" style="margin-top:22px">{html.escape(w, quote=False) if FOUNDER["words"] else w}</p>' for w in words)
+    text = f"""<h2 class="h-lg">Built by someone with a message, and no media team.</h2>
+    {paras}
+    <p class="firewall">Transformation Studio is an app you pay for because it's useful. A subscription is a purchase, not a donation.</p>"""
+    if not FOUNDER["photo"]:
+        return f"""<section class="band sand" id="story">
+  <div class="wrap story1">
+    {text}
+  </div>
+</section>"""
+    alt = html.escape(FOUNDER["photo_alt"] or "Ryan Caley")
+    return f"""<section class="band sand" id="story">
+  <div class="wrap story">
+    <figure class="founder-photo"><img src="/assets/img/founder/{FOUNDER["photo"]}" alt="{alt}" width="1200" height="1500" loading="lazy" decoding="async"></figure>
+    <div>
+    {text}
+    </div>
+  </div>
+</section>"""
+
+
 DEMOS = (PARTIALS / "app-demo.html").read_text(encoding="utf-8")
 # Audience pages with the tappable iPhone demo; tools/build_app_demo.py writes one partial per page (PHONE_START there).
 PHONE_DEMO = {slug: (PARTIALS / f"app-demo-iphone-{slug}.html").read_text(encoding="utf-8") for slug in ("pastors", "missionaries")}
@@ -329,13 +360,7 @@ def home():
   </div>
 </section>
 
-<section class="band sand" id="story">
-  <div class="wrap story1">
-    <h2 class="h-lg">Built by someone with a message, and no media team.</h2>
-    <p class="lead" style="margin-top:22px">Transformation Studio is made by Ryan Caley, a South African living in Toulouse, France, where he and his family serve as missionaries. He built the studio he needed: one place to take a message from a thought to something people can watch.</p>
-    <p class="firewall">Transformation Studio is an app you pay for because it's useful. A subscription is a purchase, not a donation.</p>
-  </div>
-</section>
+{founder()}
 
 <section class="band" id="pricing">
   <div class="wrap">

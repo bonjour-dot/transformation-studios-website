@@ -412,3 +412,7 @@ footer a:hover{text-decoration-color:currentColor}
 .doc .mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:26px}
 .doc.nf{padding:120px 0}
 .doc.nf .cta{justify-content:center}
+/* TS-WEB-GROWTH-002: founder photo slot (used only when FOUNDER["photo"] is set in build_growth_pages.py) */
+.founder-photo{margin:0}
+.founder-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px}
+@media(max-width:899px){.founder-photo{max-width:420px}}
