@@ -60,7 +60,7 @@ def page(path, title, desc, body, robots=None, scripts=(), fresh=False):
 <meta property="og:title" content="{title} — Transformation Studio">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{ORIGIN}/assets/img/og-transformation-studio.jpg">
+<meta property="og:image" content="{ORIGIN}{growth.OG_IMAGE if fresh else "/assets/img/og-transformation-studio.jpg"}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A1F16">
 <link rel="icon" href="/favicon.ico" sizes="32x32">

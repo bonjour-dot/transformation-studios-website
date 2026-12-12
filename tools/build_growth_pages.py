@@ -17,6 +17,8 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent / "site"
 ORIGIN = "https://transformationstudio.site"
 IMG = "/assets/img/g1/"
+# Social preview card (tools/og/render_og.py). New name whenever it changes: images are cached for a year.
+OG_IMAGE = "/assets/img/og-transformation-studio-2026-12.jpg"
 LAUNCHED = False
 
 READY = '<span class="chip-st">In testing now</span>'
@@ -57,7 +59,9 @@ def head(title, desc, path, demos=False):
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{ORIGIN}/assets/img/og-transformation-studio.jpg">
+<meta property="og:image" content="{ORIGIN}{OG_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F1A16">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
