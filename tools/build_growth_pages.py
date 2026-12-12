@@ -40,7 +40,8 @@ AUDIENCES = [
 ]
 
 
-def head(title, desc, path):
+def head(title, desc, path, demos=False):
+    demo_css = '\n<link rel="stylesheet" href="/assets/css/live-demos.css">' if demos else ""
     url = ORIGIN + path
     t, d = html.escape(title), html.escape(desc)
     return f"""<!DOCTYPE html>
@@ -65,7 +66,7 @@ def head(title, desc, path):
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/growth.css">
+<link rel="stylesheet" href="/assets/css/growth.css">{demo_css}
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
@@ -95,6 +96,7 @@ def nav(home):
 
 
 def footer(home):
+    demo_js = '\n<script src="/assets/js/site.js"></script>' if home else ""
     p = "" if home else "/"
     aud = "".join(f'<a href="/{s}/">{n}</a>' for s, n, _, _ in AUDIENCES)
     return f"""<footer>
@@ -108,7 +110,7 @@ def footer(home):
     <div class="legal-line"><span>A Transformation Studio subscription is a purchase, not a donation. © 2026 Transformation Solutions</span><span><a href="/privacy/" style="display:inline">Privacy</a> · <a href="/terms/" style="display:inline">Terms</a> · <a href="/legal/" style="display:inline">Legal notice</a></span></div>
   </div>
 </footer>
-<script src="/assets/js/growth.js"></script>
+<script src="/assets/js/growth.js"></script>{demo_js}
 </body>
 </html>
 """
@@ -133,6 +135,9 @@ def signup(colour="var(--accent)", line="Join the launch list and we'll send you
   </div>
 </section>
 """
+
+
+DEMOS = (Path(__file__).resolve().parent / "partials" / "live-demos.html").read_text(encoding="utf-8")
 
 
 def home():
@@ -267,6 +272,15 @@ def home():
   </div>
 </section>
 
+<section class="band" id="try" style="padding-bottom:0">
+  <div class="wrap">
+    <h2>Try it right here.</h2>
+    <p class="lead">These screens are live. Swipe the phones, tap record on the teleprompter, hold a paragraph in the transcript, and turn through the Mac.</p>
+    <p style="margin-top:14px">{READY}</p>
+  </div>
+</section>
+{DEMOS}
+
 <section class="band" id="assist">
   <div class="wrap">
     <h2 class="h-lg" style="max-width:18ch">Help when you want it. Never in your way.</h2>
@@ -354,7 +368,7 @@ def home():
 """
     return head("Transformation Studio — Your message matters. Make it reach further.",
                 "One connected place to capture, develop, create, connect and multiply your message. For iPhone, iPad and Mac. In final testing: join the launch list.",
-                "/") + nav(True) + body + footer(True)
+                "/", demos=True) + nav(True) + body + footer(True)
 
 
 COMMON_NOT = ["It doesn't livestream.", "It isn't on Android or Windows.", "It doesn't post to your social accounts for you. You share from the studio.", "Your projects don't sync between devices at launch."]
