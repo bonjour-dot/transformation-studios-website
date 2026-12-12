@@ -64,9 +64,23 @@
   }
   if (ld && ll) { ld.addEventListener("click", function () { look(false); }); ll.addEventListener("click", function () { look(true); }); }
 
-  // Launch-list forms: prototype only, nothing is sent anywhere.
-  [].slice.call(document.querySelectorAll("form[data-proto]")).forEach(function (f) {
-    f.addEventListener("submit", function (e) { e.preventDefault(); f.closest(".signup").classList.add("sent"); });
+  // Launch-list forms: sent to Netlify Forms (form name "launch-list"). Without JavaScript the form still posts normally.
+  [].slice.call(document.querySelectorAll("form[data-launch]")).forEach(function (f) {
+    var box = f.closest(".signup"), msg = f.querySelector(".ok"), btn = f.querySelector("button[type=submit]");
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (f.querySelector("[name=bot-field]").value) return;
+      var body = [].slice.call(f.querySelectorAll("input[name]")).map(function (i) { return encodeURIComponent(i.name) + "=" + encodeURIComponent(i.value); }).join("&");
+      btn.disabled = true; box.classList.remove("sent", "err");
+      fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body }).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        msg.textContent = "You're on the list. We'll email you the day it opens on the App Store.";
+        box.classList.add("sent"); f.querySelector("input[type=email]").value = "";
+      }).catch(function () {
+        msg.textContent = "That didn't go through. Please try again in a moment.";
+        box.classList.add("sent", "err");
+      }).then(function () { btn.disabled = false; });
+    });
   });
 })();
 

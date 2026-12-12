@@ -371,3 +371,7 @@ footer a:hover{text-decoration-color:currentColor}
   .ad-mac::after{display:none}
   .ad-swipe{display:block}
 }
+
+.signup .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.signup.err .ok{color:var(--script)}
+.signup small a{color:inherit}

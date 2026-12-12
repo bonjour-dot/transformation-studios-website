@@ -123,12 +123,15 @@ def signup(colour="var(--accent)", line="Join the launch list and we'll send you
     <div class="final" style="background:{colour}">
       <div><h2 class="h-lg">{h}</h2><p>{line}</p></div>
       <div class="signup">
-        <form data-proto>
+        <form name="launch-list" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-launch>
+          <input type="hidden" name="form-name" value="launch-list">
+          <input type="hidden" name="page" value="{ident[3:] or 'home'}">
+          <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <label for="{ident}">Your email</label>
           <input id="{ident}" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
           <button class="btn btn-primary" type="submit">Join the launch list</button>
-          <small>One launch email, then occasional product news. Unsubscribe any time.</small>
-          <p class="ok" role="status">The launch list isn't open yet. Nothing was sent.</p>
+          <small>One launch email, then occasional product news. Unsubscribe any time. <a href="/privacy/">Privacy</a></small>
+          <p class="ok" role="status"></p>
         </form>
       </div>
     </div>

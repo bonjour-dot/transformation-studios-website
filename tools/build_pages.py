@@ -101,7 +101,7 @@ FAQ = '''<details><summary>Does one subscription cover iPhone, Mac and iPad?</su
 '''
 
 # ---------------------------------------------------------------- privacy
-privacy = doc("Privacy", "Privacy policy", f"Last updated {UPDATED}.", f'''
+privacy = doc("Privacy", "Privacy policy", "Last updated 12 December 2026.", f'''
     <h2>The short version</h2>
     <p>Your videos, photos, recordings and transcripts are made and kept on your own devices, and in the folder you choose, such as iCloud or Google Drive. We never receive them. We only keep what is needed for your account and your subscription.</p>
 
@@ -142,6 +142,7 @@ privacy = doc("Privacy", "Privacy policy", f"Last updated {UPDATED}.", f'''
 
     <h2>This website</h2>
     <p>This website sets no cookies and has no visitor tracking. Our host, Netlify, keeps standard server logs (such as IP address and the page requested) to run and protect the site. If you email us, we keep your message so we can reply.</p>
+    <p><b>Launch list.</b> If you join the launch list on this website, we keep your email address so we can send you one email when the app opens on the App Store, and occasional product news after that. We collect it with your consent. It is stored by Netlify, our host. You can unsubscribe or ask us to delete it at any time by emailing <a data-support data-fill href="mailto:admin@transformationsolutions.site">admin@transformationsolutions.site</a>.</p>
 
     <h2>How long we keep it</h2>
     <p>Account data: while your account exists, then deleted within 30 days of you deleting it. Subscription status: while your account exists. Apple keeps the payment invoices.</p>
