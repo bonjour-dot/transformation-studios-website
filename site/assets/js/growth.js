@@ -122,6 +122,8 @@
       var on = ad.getAttribute("data-hints") !== "on"; ad.setAttribute("data-hints", on ? "on" : "off"); hintBtn.setAttribute("aria-pressed", on ? "true" : "false");
     });
     ad.setAttribute("data-hints", "on");
-    var first = ad.querySelector(".ad-s"); cur = null; first.hidden = true; show(first.getAttribute("data-id"), false, false);
+    var first = ad.querySelector(".ad-s"), start = ad.getAttribute("data-start"); cur = null; first.hidden = true;
+    if (start && screens[start] && start !== "home") stack.push("home");
+    show(start && screens[start] ? start : first.getAttribute("data-id"), false, false);
   });
 })();

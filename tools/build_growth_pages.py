@@ -57,7 +57,7 @@ def head(title, desc, path, demos=False):
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{ORIGIN}/assets/img/og-transformation-studio.jpg">
+<meta property="og:image" content="{ORIGIN}/assets/img/og-transformation-studio-v2.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F1A16">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -140,7 +140,31 @@ def signup(colour="var(--accent)", line="Join the launch list and we'll send you
 """
 
 
+PHONE_DEMO = (Path(__file__).resolve().parent / "partials" / "app-demo-iphone.html").read_text(encoding="utf-8")
+# Audience pages that carry the tappable phone, and the screen each one opens on.
+AUDIENCE_DEMO = {"pastors": "prompter", "missionaries": "video"}
+
+# Founder story. To publish Ryan's own words and photo: put the text in FOUNDER_WORDS
+# (plain paragraphs, one per list item) and a 1200 x 1500 px portrait (4:5) at
+# site/assets/img/<new name>.jpg, then set FOUNDER_PHOTO to ("/assets/img/<new name>.jpg", "alt text").
+FOUNDER_WORDS = ["Transformation Studio is made by Ryan Caley, a South African living in Toulouse, France, where he and his family serve as missionaries. He built the studio he needed: one place to take a message from a thought to something people can watch."]
+FOUNDER_PHOTO = None
+
 DEMOS = (Path(__file__).resolve().parent / "partials" / "app-demo.html").read_text(encoding="utf-8")
+
+
+def story():
+    words = "".join(f'<p class="lead" style="margin-top:22px">{w}</p>' for w in FOUNDER_WORDS)
+    photo = (f'<img class="story-photo" src="{FOUNDER_PHOTO[0]}" alt="{html.escape(FOUNDER_PHOTO[1])}" width="1200" height="1500" loading="lazy">' if FOUNDER_PHOTO else "")
+    return f"""<section class="band sand" id="story">
+  <div class="wrap story1{' has-photo' if FOUNDER_PHOTO else ''}">
+    {photo}<div>
+    <h2 class="h-lg">Built by someone with a message, and no media team.</h2>
+    {words}
+    <p class="firewall">Transformation Studio is an app you pay for because it's useful. A subscription is a purchase, not a donation.</p>
+    </div>
+  </div>
+</section>"""
 
 
 def home():
@@ -322,13 +346,7 @@ def home():
   </div>
 </section>
 
-<section class="band sand" id="story">
-  <div class="wrap story1">
-    <h2 class="h-lg">Built by someone with a message, and no media team.</h2>
-    <p class="lead" style="margin-top:22px">Transformation Studio is made by Ryan Caley, a South African living in Toulouse, France, where he and his family serve as missionaries. He built the studio he needed: one place to take a message from a thought to something people can watch.</p>
-    <p class="firewall">Transformation Studio is an app you pay for because it's useful. A subscription is a purchase, not a donation.</p>
-  </div>
-</section>
+{story()}
 
 <section class="band" id="pricing">
   <div class="wrap">
@@ -489,6 +507,17 @@ def audience(slug, name, k):
     week = "".join(f'<article class="day {c}"><small>{s}</small><h3>{h}</h3><p>{p}</p></article>' for c, s, h, p in d["week"])
     nots = "".join(f"<li>{n}</li>" for n in d["nots"])
     others = "".join(f'<a href="/{s}/" style="display:inline">{n}</a> · ' for s, n, _, _ in AUDIENCES if s != slug)
+    demo = ""
+    if slug in AUDIENCE_DEMO:
+        demo = f"""<section class="band" id="try" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h-lg">Try it right here.</h2>
+    <p class="lead" style="margin-top:16px">These are real screens from the studio as it is today. Tap the glowing areas to move through it, the way you would in the app.</p>
+    <div class="ad-wrap"><div>{PHONE_DEMO.replace("{START}", AUDIENCE_DEMO[slug])}</div></div>
+    <p class="fine" style="margin-top:22px">Captures from the approved test build. Sample names and projects are test data. Editing tools open in the app, not on this page.</p>
+  </div>
+</section>
+"""
     body = f"""<main id="main">
 <section class="aud-hero">
   <div class="wrap">
@@ -537,6 +566,7 @@ def audience(slug, name, k):
     <div class="honest"><h3>What it doesn't do</h3><ul>{nots}</ul></div>
   </div>
 </section>
+{demo}
 {signup(colour, "Join the launch list. One email on launch day.", "Ready when the App Store opens.", "em-" + slug)}
 <section class="band" style="padding-top:0"><div class="wrap"><p class="fine">Also for: {others}<a href="/" style="display:inline">everyone with a message</a></p></div></section>
 </main>

@@ -143,6 +143,9 @@ def main():
     part = ('<div class="ad-wrap">\n<div>\n<h3>On iPhone</h3>\n' + device("iphone", PHONE, PHONE_TABS, fi, 520, "iPhone", "iPhone") +
             '\n</div>\n<div>\n<h3>On Mac</h3>\n' + device("mac", MAC, MAC_TABS, fm, 1440, "Mac", "Mac") + "\n</div>\n</div>\n")
     (ROOT / "tools/partials").mkdir(exist_ok=True)
+    # Phone on its own, for the audience pages. {START} is filled in by build_growth_pages.py.
+    phone = device("iphone", PHONE, PHONE_TABS, fi, 520, "iPhone", "iPhone").replace('data-ad data-look="dark"', 'data-ad data-look="dark" data-start="{START}"', 1)
+    (ROOT / "tools/partials/app-demo-iphone.html").write_text(phone + "\n", encoding="utf-8")
     (ROOT / "tools/partials/app-demo.html").write_text(part, encoding="utf-8")
     n = len(list(OUT.glob("*.webp"))); size = sum(p.stat().st_size for p in OUT.glob("*.webp"))
     print(f"wrote partial ({len(part)} bytes), {n} images, {size // 1024} KB")

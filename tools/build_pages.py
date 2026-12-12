@@ -2,7 +2,7 @@
 """Writes the small pages (privacy, terms, support, 404) into site/ so they share one nav, footer and <head>.
 
 Run from the repo root:  python3 tools/build_pages.py
-The home page (site/index.html) is edited by hand and is not touched by this script.
+The home page and audience pages are written by tools/build_growth_pages.py.
 """
 import pathlib
 
@@ -19,13 +19,13 @@ LOGO = ('<svg width="0" height="0" style="position:absolute" aria-hidden="true">
 NAV = '''<header class="nav">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Transformation Studio home"><svg><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a>
-    <nav class="nav-links" aria-label="Main"><a href="/#all">All in one</a><a href="/#edit">Editing</a><a href="/#prompter">Teleprompter</a><a href="/#voice">Transcripts</a><a href="/#mac">Mac</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a></nav>
-    <a class="btn btn-primary" href="/#pricing" data-store="ios">Try it free</a>
+    <nav class="nav-links" aria-label="Main"><a href="/#how">How it works</a><a href="/#studios">Studios</a><a href="/#who">Who it's for</a><a href="/#pricing">Pricing</a><a href="/#story">Our story</a></nav>
+    <a class="btn btn-primary" href="/#join">Join the launch list</a>
   </div>
 </header>'''
 
-FOOTER = ('<footer><div class="wrap"><span>Transformation Studio is made by Transformation Solutions, a small studio in France. © 2026 Transformation Solutions</span>'
-          '<span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a><a data-support href="mailto:admin@transformationsolutions.site">Contact</a></span></div></footer>')
+FOOTER = ('<footer><div class="wrap"><span>A Transformation Studio subscription is a purchase, not a donation. © 2026 Transformation Solutions</span>'
+          '<span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/legal/">Legal notice</a><a href="/support/">Support</a><a data-support href="mailto:admin@transformationsolutions.site">Contact</a><a href="/login/">Sign in</a></span></div></footer>')
 
 DRAFT = '<p class="draft" role="note"><b>DRAFT: to review before launch.</b> This page is not final. Anything marked <mark>[TO CONFIRM]</mark> still needs checking before launch.</p>'
 TC = '<mark>[TO CONFIRM]</mark>'
@@ -52,7 +52,7 @@ def page(path, title, desc, body, robots=None, scripts=()):
 <meta property="og:title" content="{title} — Transformation Studio">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{ORIGIN}/assets/img/og-transformation-studio.jpg">
+<meta property="og:image" content="{ORIGIN}/assets/img/og-transformation-studio-v2.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A1F16">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -112,7 +112,7 @@ privacy = doc("Privacy", "Privacy policy", "Last updated 12 December 2026.", f''
     <p>Speech-to-text and captions run on your device. Editing and exporting also happen on your device. {TC} <span class="tc-note">(that translation and voice clean-up also run on the device, on iPhone and iPad as well as Mac)</span></p>
 
     <h2>What we collect</h2>
-    <div class="tablewrap"><table>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Table: what we collect"><table>
       <thead><tr><th>What</th><th>Why</th><th>Legal basis (GDPR)</th></tr></thead>
       <tbody>
         <tr><td>Email address, and name if you sign in with Apple or Google</td><td>To create your account and sign you in</td><td>Contract</td></tr>
