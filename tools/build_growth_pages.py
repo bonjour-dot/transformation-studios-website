@@ -78,7 +78,7 @@ def nav(home):
     aud_links = "".join(f'<a href="/{s}/">For {n.lower()}</a>' for s, n, _, _ in AUDIENCES)
     return f"""<header class="nav">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Transformation Studio home"><svg aria-hidden="true"><use href="#logo"/></svg><span>Transformation <b>Studio</b></span></a>
+    <a class="brand" href="/" aria-label="Transformation Studio home"><svg aria-hidden="true"><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a>
     <nav class="nav-links" aria-label="Main">
       <a href="{p}#how">How it works</a><a href="{p}#studios">Studios</a><a href="{p}#who">Who it's for</a><a href="{p}#pricing">Pricing</a><a href="{p}#story">Our story</a>
       <a class="btn btn-primary btn-sm" href="#join">Join the launch list</a>
@@ -100,7 +100,7 @@ def footer(home):
     return f"""<footer>
   <div class="wrap">
     <div class="foot">
-      <div><a class="brand" href="/" style="color:var(--text)"><svg aria-hidden="true"><use href="#logo"/></svg><span>Transformation <b>Studio</b></span></a><p style="margin-top:14px;max-width:30ch">Made in Toulouse, France, by Transformation Solutions.</p></div>
+      <div><a class="brand" href="/" style="color:var(--text)"><svg aria-hidden="true"><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a><p style="margin-top:14px;max-width:30ch">Made in Toulouse, France, by Transformation Solutions.</p></div>
       <div><h2 class="foot-h">Product</h2><a href="{p}#how">How it works</a><a href="{p}#studios">Studios</a><a href="{p}#pricing">Pricing</a><a href="{p}#faq">Questions</a></div>
       <div><h2 class="foot-h">Who it's for</h2>{aud}</div>
       <div><h2 class="foot-h">Help</h2><a href="/support/">Support</a><a href="/login/">Sign in</a></div>

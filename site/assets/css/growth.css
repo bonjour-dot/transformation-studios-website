@@ -45,8 +45,11 @@ p{margin:0;text-wrap:pretty}
 .nav{position:sticky;top:0;z-index:30;background:rgba(11,19,16,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #24382F}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Fraunces",serif;font-weight:650;font-size:19px;letter-spacing:-.01em;white-space:nowrap}
-.brand svg{width:38px;height:38px;flex:none}
-.brand b{font-weight:650;color:var(--script)}
+.brand svg{width:40px;height:40px;flex:none}
+/* Approved lockup, copied from site.css so the logo is identical on every page */
+.wordmark{display:flex;flex-direction:column;line-height:1}
+.wordmark b{font-family:'Brush Script MT','Brush Script Std','Yellowtail',cursive;font-weight:400;font-size:28px;color:var(--text);letter-spacing:0}
+.wordmark i{font-style:normal;font-family:"DM Sans",sans-serif;font-size:9px;font-weight:800;letter-spacing:5px;color:var(--video);margin:-1px 0 0 2px}
 .nav-links{display:none;gap:26px;align-items:center}
 .nav-links a{color:#C9DACF;text-decoration:none;font-size:15px}
 .nav-links a:hover,.nav-links a[aria-current]{color:var(--text)}
