@@ -122,6 +122,7 @@
       var on = ad.getAttribute("data-hints") !== "on"; ad.setAttribute("data-hints", on ? "on" : "off"); hintBtn.setAttribute("aria-pressed", on ? "true" : "false");
     });
     ad.setAttribute("data-hints", "on");
-    var first = ad.querySelector(".ad-s"); cur = null; first.hidden = true; show(first.getAttribute("data-id"), false, false);
+    // Open on the screen named in data-start (audience pages), otherwise the first one.
+    var first = screens[ad.getAttribute("data-start")] || ad.querySelector(".ad-s"); cur = null; first.hidden = true; show(first.getAttribute("data-id"), false, false);
   });
 })();

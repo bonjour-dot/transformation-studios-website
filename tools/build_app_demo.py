@@ -7,7 +7,8 @@ Source (read-only): the app repository, branch integration/ts-int-001
 Nothing is redrawn. Each screen is a real capture; the tap areas only move between captures.
 
 Usage:  python3 tools/build_app_demo.py <folder holding the extracted Docs/ tree>
-Writes: site/assets/img/v12/*.webp  and  tools/partials/app-demo.html
+Writes: site/assets/img/v12/*.webp, tools/partials/app-demo.html (home page: iPhone and Mac)
+        and tools/partials/app-demo-iphone-<audience>.html (iPhone only, opening on PHONE_START[audience]).
 Run before build_growth_pages.py.
 """
 import sys, html
@@ -94,6 +95,8 @@ MAC = [
  ("library", "library/library", "Library", READY, "Everything you make, by studio and folder.", side()),
  ("recent", "library/recent", "Recent", READY, "Pick up where you stopped.", side()),
 ]
+# Audience pages that carry the iPhone demo, and the screen each one opens on (TS-WEB-GROWTH-002).
+PHONE_START = {"pastors": "prompter", "missionaries": "video"}
 MAC_TABS = ["home", "video", "prompter", "photo", "audio", "slides", "thoughts", "connected", "library"]
 PHONE_TABS = ["home", "video", "prompter", "photo", "audio", "library", "projects", "ai", "multiply"]
 
@@ -104,8 +107,9 @@ def conv(src, name, width):
     im.save(OUT / name, "WEBP", quality=80, method=6)
     return im.size
 
-def device(kind, screens, tabs, find, width, title, label):
-    out = [f'<div class="ad ad-{kind}" data-ad data-look="dark">',
+def device(kind, screens, tabs, find, width, title, label, start=None):
+    start = start or screens[0][0]
+    out = [f'<div class="ad ad-{kind}" data-ad data-look="dark" data-start="{start}">',
            f'<div class="ad-tabs" role="group" aria-label="{label}: jump to a screen">']
     names = {s[0]: s[2] for s in screens}
     for t in tabs: out.append(f'<button type="button" data-go="{t}" aria-pressed="false">{html.escape(names[t])}</button>')
@@ -116,7 +120,7 @@ def device(kind, screens, tabs, find, width, title, label):
         (w, h) = (0, 0)
         for look in ("dark", "light"):
             w, h = conv(find(f, look), f"{kind}-{sid}-{look}.webp", width)
-        first = i == 0
+        first = sid == start
         out.append(f'<div class="ad-s" data-id="{sid}" data-name="{html.escape(name)}" data-status="{status}" data-st="{ST[status].strip()}" data-hint="{html.escape(hint)}"{"" if first else " hidden"}>')
         src = f'{IMG}{kind}-{sid}-dark.webp'
         out.append(f'<img {"src" if first else "data-src"}="{src}" data-base="{IMG}{kind}-{sid}-" alt="{html.escape(title)}: {html.escape(name)}" width="{w}" height="{h}" decoding="async">')
@@ -144,6 +148,9 @@ def main():
             '\n</div>\n<div>\n<h3>On Mac</h3>\n' + device("mac", MAC, MAC_TABS, fm, 1440, "Mac", "Mac") + "\n</div>\n</div>\n")
     (ROOT / "tools/partials").mkdir(exist_ok=True)
     (ROOT / "tools/partials/app-demo.html").write_text(part, encoding="utf-8")
+    for slug, start in PHONE_START.items():
+        one = '<div class="ad-wrap ad-one">\n' + device("iphone", PHONE, PHONE_TABS, fi, 520, "iPhone", "iPhone", start) + "\n</div>\n"
+        (ROOT / f"tools/partials/app-demo-iphone-{slug}.html").write_text(one, encoding="utf-8")
     n = len(list(OUT.glob("*.webp"))); size = sum(p.stat().st_size for p in OUT.glob("*.webp"))
     print(f"wrote partial ({len(part)} bytes), {n} images, {size // 1024} KB")
 

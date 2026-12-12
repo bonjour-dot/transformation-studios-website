@@ -20,18 +20,27 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/growth.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to the page</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 50 50"><rect width="50" height="50" rx="14" fill="#FFF4E6"/><rect x="10.5" y="19" width="3" height="12" rx="1.5" fill="#E8572A"/><rect x="16.5" y="13.5" width="3" height="23" rx="1.5" fill="#E8572A"/><rect x="22.5" y="17.5" width="3" height="15" rx="1.5" fill="#E8572A"/><path d="M27.5 18L39.5 25L27.5 32Z" fill="#1F8A63"/></symbol></svg>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Transformation Studio home"><svg><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a>
-    <nav class="nav-links" aria-label="Main"><a href="/#all">All in one</a><a href="/#edit">Editing</a><a href="/#prompter">Teleprompter</a><a href="/#voice">Transcripts</a><a href="/#mac">Mac</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a></nav>
-    <a class="btn btn-primary" href="/#pricing" data-store="ios">Try it free</a>
+    <a class="brand" href="/" aria-label="Transformation Studio home"><svg aria-hidden="true"><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/#how">How it works</a><a href="/#studios">Studios</a><a href="/#who">Who it's for</a><a href="/#pricing">Pricing</a><a href="/#story">Our story</a>
+      <a class="btn btn-primary btn-sm" href="/#join">Join the launch list</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="sheet" id="menu">
+    <a href="/#how">How it works</a><a href="/#studios">Studios</a><a href="/#pricing">Pricing</a><a href="/#story">Our story</a>
+    <a href="/pastors/">For pastors and churches</a><a href="/missionaries/">For missionaries and ministries</a><a href="/creators/">For content creators</a><a href="/entrepreneurs/">For entrepreneurs</a><a href="/coaches/">For coaches</a><a href="/educators/">For educators</a><a href="/speakers/">For speakers</a>
+    <a class="btn btn-primary" style="margin-top:16px;border:0" href="/#join">Join the launch list</a>
   </div>
 </header>
-<main id="top">
+<main id="main">
 <section class="doc nf">
   <div class="wrap" style="text-align:center">
     <div class="eyebrow">Page not found</div>
@@ -41,7 +50,18 @@
   </div>
 </section>
 </main>
-<footer><div class="wrap"><span>Transformation Studio is made by Transformation Solutions, a small studio in France. © 2026 Transformation Solutions</span><span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a><a data-support href="mailto:admin@transformationsolutions.site">Contact</a></span></div></footer>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="/" style="color:var(--text)"><svg aria-hidden="true"><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a><p style="margin-top:14px;max-width:30ch">Made in Toulouse, France, by Transformation Solutions.</p></div>
+      <div><h2 class="foot-h">Product</h2><a href="/#how">How it works</a><a href="/#studios">Studios</a><a href="/#pricing">Pricing</a><a href="/#faq">Questions</a></div>
+      <div><h2 class="foot-h">Who it's for</h2><a href="/pastors/">Pastors and churches</a><a href="/missionaries/">Missionaries and ministries</a><a href="/creators/">Content creators</a><a href="/entrepreneurs/">Entrepreneurs</a><a href="/coaches/">Coaches</a><a href="/educators/">Educators</a><a href="/speakers/">Speakers</a></div>
+      <div><h2 class="foot-h">Help</h2><a href="/support/">Support</a><a href="/login/">Sign in</a></div>
+    </div>
+    <div class="legal-line"><span>A Transformation Studio subscription is a purchase, not a donation. © 2026 Transformation Solutions</span><span><a href="/privacy/" style="display:inline">Privacy</a> · <a href="/terms/" style="display:inline">Terms</a> · <a href="/legal/" style="display:inline">Legal notice</a></span></div>
+  </div>
+</footer>
+<script src="/assets/js/growth.js"></script>
 <script src="/assets/js/site.js"></script>
 </body>
 </html>

@@ -1,10 +1,18 @@
 #!/usr/bin/env python3
-"""Writes the small pages (privacy, terms, support, 404) into site/ so they share one nav, footer and <head>.
+"""Writes the small pages (privacy, terms, support, 404) and the sign-in shells into site/.
 
 Run from the repo root:  python3 tools/build_pages.py
-The home page (site/index.html) is edited by hand and is not touched by this script.
+The home page and audience pages come from tools/build_growth_pages.py and are not touched here.
+
+Since TS-WEB-GROWTH-002, privacy, terms, support and 404 use the same header and footer as the new
+pages (taken from build_growth_pages.py) and growth.css. The sign-in, account and password pages
+keep the older header, footer and site.css on purpose.
 """
 import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import build_growth_pages as growth  # noqa: E402  (the shared header and footer)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "site"
 ORIGIN = "https://transformationstudio.site"
@@ -32,7 +40,7 @@ TC = '<mark>[TO CONFIRM]</mark>'
 MAIL = '<a data-support data-fill href="mailto:admin@transformationsolutions.site">admin@transformationsolutions.site</a>'
 
 
-def page(path, title, desc, body, robots=None, scripts=()):
+def page(path, title, desc, body, robots=None, scripts=(), fresh=False):
     url = ORIGIN + path
     mime = "font/woff2" if FONT == "woff2" else "font/ttf"
     head = f'''<!DOCTYPE html>
@@ -61,10 +69,18 @@ def page(path, title, desc, body, robots=None, scripts=()):
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/Fraunces.{FONT}" as="font" type="{mime}" crossorigin>
 <link rel="preload" href="/assets/fonts/DMSans.{FONT}" as="font" type="{mime}" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/{"growth" if fresh else "site"}.css">
 </head>
 <body>
-{LOGO}
+'''
+    if fresh:
+        # New header and footer. site.js stays for the support e-mail links (data-support).
+        head += ('<a class="skip" href="#main">Skip to the page</a>\n' + growth.LOGO + "\n" + growth.nav(False, "/#join")
+                 + f'<main id="main">\n{body}\n</main>\n'
+                 + growth.footer(False).replace('<script src="/assets/js/growth.js"></script>',
+                                                '<script src="/assets/js/growth.js"></script>\n<script src="/assets/js/site.js"></script>'))
+    else:
+        head += f'''{LOGO}
 {NAV}
 <main id="top">
 {body}
@@ -225,10 +241,10 @@ notfound = '''<section class="doc nf">
   </div>
 </section>'''
 
-page("/privacy/", "Privacy policy", "How Transformation Studio handles your data. Speech-to-text and captions run on your device.", privacy)
-page("/terms/", "Terms of use", "Subscription terms for Transformation Studio: $9.99 a month or $99.99 a year, 7-day free trial, managed in your Apple ID settings.", terms)
-page("/support/", "Support", "Get help with Transformation Studio, and see how to cancel or restore your subscription.", support)
-page("/404.html", "Page not found", "This page could not be found.", notfound, robots="noindex")
+page("/privacy/", "Privacy policy", "How Transformation Studio handles your data. Speech-to-text and captions run on your device.", privacy, fresh=True)
+page("/terms/", "Terms of use", "Subscription terms for Transformation Studio: $9.99 a month or $99.99 a year, 7-day free trial, managed in your Apple ID settings.", terms, fresh=True)
+page("/support/", "Support", "Get help with Transformation Studio, and see how to cancel or restore your subscription.", support, fresh=True)
+page("/404.html", "Page not found", "This page could not be found.", notfound, robots="noindex", fresh=True)
 
 
 # ---------------------------------------------------------------- sign-in pages (AUTH-BRAND-001)

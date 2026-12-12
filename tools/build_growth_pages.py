@@ -74,7 +74,7 @@ def head(title, desc, path, demos=False):
 """
 
 
-def nav(home):
+def nav(home, join="#join"):
     p = "" if home else "/"
     aud_links = "".join(f'<a href="/{s}/">For {n.lower()}</a>' for s, n, _, _ in AUDIENCES)
     return f"""<header class="nav">
@@ -82,14 +82,14 @@ def nav(home):
     <a class="brand" href="/" aria-label="Transformation Studio home"><svg aria-hidden="true"><use href="#logo"/></svg><span class="wordmark"><b>Transformation</b><i>STUDIO</i></span></a>
     <nav class="nav-links" aria-label="Main">
       <a href="{p}#how">How it works</a><a href="{p}#studios">Studios</a><a href="{p}#who">Who it's for</a><a href="{p}#pricing">Pricing</a><a href="{p}#story">Our story</a>
-      <a class="btn btn-primary btn-sm" href="#join">Join the launch list</a>
+      <a class="btn btn-primary btn-sm" href="{join}">Join the launch list</a>
     </nav>
     <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
   <div class="sheet" id="menu">
     <a href="{p}#how">How it works</a><a href="{p}#studios">Studios</a><a href="{p}#pricing">Pricing</a><a href="{p}#story">Our story</a>
     {aud_links}
-    <a class="btn btn-primary" style="margin-top:16px;border:0" href="#join">Join the launch list</a>
+    <a class="btn btn-primary" style="margin-top:16px;border:0" href="{join}">Join the launch list</a>
   </div>
 </header>
 """
@@ -140,7 +140,10 @@ def signup(colour="var(--accent)", line="Join the launch list and we'll send you
 """
 
 
-DEMOS = (Path(__file__).resolve().parent / "partials" / "app-demo.html").read_text(encoding="utf-8")
+PARTIALS = Path(__file__).resolve().parent / "partials"
+DEMOS = (PARTIALS / "app-demo.html").read_text(encoding="utf-8")
+# Audience pages with the tappable iPhone demo; tools/build_app_demo.py writes one partial per page (PHONE_START there).
+PHONE_DEMO = {slug: (PARTIALS / f"app-demo-iphone-{slug}.html").read_text(encoding="utf-8") for slug in ("pastors", "missionaries")}
 
 
 def home():
@@ -488,6 +491,18 @@ def audience(slug, name, k):
     checks = "".join(f"<li><b>{a}</b> {b}</li>" for a, b in d["checks"])
     week = "".join(f'<article class="day {c}"><small>{s}</small><h3>{h}</h3><p>{p}</p></article>' for c, s, h, p in d["week"])
     nots = "".join(f"<li>{n}</li>" for n in d["nots"])
+    try_it = ""
+    if slug in PHONE_DEMO:
+        try_it = f"""<section class="band" id="try">
+  <div class="wrap">
+    <h2 class="h-lg">Try it right here.</h2>
+    <p class="lead" style="margin-top:16px">These are real screens from the studio as it is today, in Dark Forest and Light Sand. Tap the glowing areas to move through it, the way you would in the app.</p>
+{PHONE_DEMO[slug]}
+    <p class="fine" style="margin-top:22px">Captures from the approved test build. Sample names and projects are test data. Editing tools open in the app, not on this page.</p>
+  </div>
+</section>
+
+"""
     others = "".join(f'<a href="/{s}/" style="display:inline">{n}</a> · ' for s, n, _, _ in AUDIENCES if s != slug)
     body = f"""<main id="main">
 <section class="aud-hero">
@@ -520,7 +535,7 @@ def audience(slug, name, k):
   </div>
 </section>
 
-<section class="band">
+{try_it}<section class="band">
   <div class="wrap two flip">
     <div class="mac"><img src="{IMG}mac-connected-projects-dark.webp" alt="Connected Projects on Mac" loading="lazy"></div>
     <div>
